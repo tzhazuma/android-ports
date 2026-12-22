@@ -1,0 +1,115 @@
+{
+  "version": 1,
+  "craft_catalog": {
+    "url": "https://getartcraft.com/launcher-catalog.toml",
+    "extra_repos": [
+      "storytold/craft-launcher"
+    ],
+    "alias_to_port_ids": {
+      "pdfcraft": ["printcraft"],
+      "craft-launcher": ["artcraftlauncher"]
+    },
+    "standalone_port_repos": {
+      "gridcraft": "tzhazuma/gridcraft-android",
+      "craft-launcher": "tzhazuma/craft-launcher-android"
+    }
+  },
+  "port_upstreams": [
+    {
+      "port_repo": "tzhazuma/homebrew-py",
+      "upstreams": [
+        {"repo": "Homebrew/brew", "branches": ["main"], "release": true},
+        {"repo": "Homebrew/homebrew-core", "branches": ["main"], "release": false}
+      ],
+      "notes": "homebrew-py also runs its own weekly track-upstream.yml"
+    },
+    {
+      "port_repo": "tzhazuma/freecad-android",
+      "upstreams": [
+        {"repo": "FreeCAD/FreeCAD", "branches": ["main"], "release": true}
+      ],
+      "notes": "Compare FreeCAD release 26.3 and main HEAD; full APK needs Qt/OCCT prefix rebuild"
+    },
+    {
+      "port_repo": "tzhazuma/blender-android",
+      "upstreams": [
+        {"repo": "blender/blender", "branches": ["android", "main"], "release": false, "tags": true}
+      ],
+      "notes": "Tracks official blender android branch and newest version tags"
+    },
+    {
+      "port_repo": "tzhazuma/octave-android",
+      "upstreams": [
+        {"repo": "gnu-octave/octave", "branches": null, "release": false}
+      ],
+      "special_sources": [
+        {"id": "gnu_octave_ftp", "type": "gnu_ftp", "url": "https://ftp.gnu.org/gnu/octave/"}
+      ],
+      "notes": "Version authority is ftp.gnu.org tarball release (11.3.0 at baseline)"
+    },
+    {
+      "port_repo": "tzhazuma/vscode-android",
+      "upstreams": [
+        {"repo": "coder/code-server", "branches": ["main"], "release": true}
+      ]
+    },
+    {
+      "port_repo": "tzhazuma/dsh-android",
+      "upstreams": [
+        {"repo": "deepseek-ai/deepseek-harness", "branches": null, "release": false, "tags": true}
+      ],
+      "special_sources": [
+        {"id": "npm_dsh", "type": "npm", "package": "@deepseek-ai/dsh"}
+      ],
+      "notes": "dsh ships pre-release tags (e.g. dsh-v0.3.0-rc.4); npm latest is authoritative"
+    },
+    {
+      "port_repo": "tzhazuma/artcraft-android",
+      "upstreams": [
+        {"repo": "storytold/craft-launcher", "branches": ["main"], "release": true, "cargo_paths": ["apps/artcraft-launcher/Cargo.toml", "Cargo.toml"]}
+      ],
+      "notes": "Per-app upstreams come from launcher-catalog.toml in craft_catalog section"
+    },
+    {
+      "port_repo": "tzhazuma/artcraft-mobile-port",
+      "upstreams": [
+        {"repo": "storytold/craft-launcher", "branches": ["main"], "release": true, "cargo_paths": ["apps/artcraft-launcher/Cargo.toml", "Cargo.toml"]}
+      ],
+      "notes": "Guide + experimental patches; per-app catalog tracked above"
+    },
+    {
+      "port_repo": "tzhazuma/craft-launcher-android",
+      "upstreams": [
+        {"repo": "storytold/craft-launcher", "branches": ["main"], "release": true, "cargo_paths": ["apps/artcraft-launcher/Cargo.toml", "Cargo.toml"]}
+      ]
+    },
+    {
+      "port_repo": "tzhazuma/gridcraft-android",
+      "upstreams": [
+        {"repo": "storytold/gridcraft", "branches": ["main"], "release": true, "cargo_paths": ["Cargo.toml"]}
+      ]
+    },
+    {
+      "port_repo": "tzhazuma/logisim-evolution-mobile",
+      "upstreams": [
+        {
+          "repo": "logisim-evolution/logisim-evolution",
+          "branches": null,
+          "release": true,
+          "pinned_commit": "0fbe8f35fdbc5f5eed3912439974052b9d721d69"
+        }
+      ],
+      "notes": "Reference commit is behavioral reference for clean-room mobile model; check upstream drift"
+    },
+    {
+      "port_repo": "tzhazuma/termux-relocated-fixes",
+      "upstreams": [
+        {"repo": "termux/termux-tools", "branches": ["master"], "release": false},
+        {"repo": "termux/termux-packages", "branches": ["master"], "release": false}
+      ]
+    }
+  ],
+  "extra_forks_to_track": [
+    {"fork": "tzhazuma/brew", "upstream": "Homebrew/brew", "branch": "main"}
+  ]
+}
