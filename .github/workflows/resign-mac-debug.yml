@@ -1,0 +1,56 @@
+name: Re-sign published APKs with Mac debug key (no build)
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  actions: read
+
+concurrency:
+  group: mac-debug-resign
+  cancel-in-progress: false
+
+jobs:
+  resign:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    env:
+      GH_TOKEN: ${{ secrets.RESIGN_TOKEN }}
+      GITHUB_TOKEN: ${{ secrets.RESIGN_TOKEN }}
+      RESIGN_TOKEN: ${{ secrets.RESIGN_TOKEN }}
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: "21"
+
+      - name: Locate Android build-tools
+        run: |
+          set -euo pipefail
+          if ! ls "$ANDROID_HOME"/build-tools/*/apksigner >/dev/null 2>&1; then
+            yes | "$ANDROID_HOME/cmdline-tools/latest/bin/sdkmanager" --licenses >/dev/null 2>&1 || true
+            "$ANDROID_HOME/cmdline-tools/latest/bin/sdkmanager" "build-tools;36.0.0" >/dev/null
+          fi
+          BT=$(ls -d "$ANDROID_HOME"/build-tools/* | sort -V | tail -1)
+          test -x "$BT/apksigner"
+          echo "APKSIGNER=$BT/apksigner" >> "$GITHUB_ENV"
+          echo "Using build-tools: $BT"
+
+      - name: Decode and verify Mac debug keystore
+        env:
+          KS_B64: ${{ secrets.MAC_DEBUG_KEYSTORE_B64 }}
+        run: |
+          set +x
+          set -euo pipefail
+          printf '%s' "$KS_B64" | base64 -d > /tmp/mac.keystore
+          chmod 600 /tmp/mac.keystore
+          echo "3d0ab5306cf6a7013aea22de105fc941230e1a544287c49fa88ab238f8a6962f  /tmp/mac.keystore" | sha256sum -c -
+          keytool -list -v -keystore /tmp/mac.keystore -storepass android | grep -i "SHA256" | head -2
+
+      - name: Serial apksigner re-sign and verify (no Rust/C++ build)
+        run: |
+          set -euo pipefail
+          python3 scripts/resign_apks.py
