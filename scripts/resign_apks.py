@@ -198,7 +198,7 @@ def main():
     suite_rel = api(f"repos/{suite_repo}/releases/tags/{suite_tag}")
     targets = [(suite_repo, suite_tag, a["name"]) for a in suite_rel.get("assets", []) if a["name"].endswith(".apk")]
     # Also include expected suite APK names currently known (in case missing due earlier clobber)
-    for extra in ["cadcraft-0.22.1-android-arm64.apk", "deckcraft-0.20.0-android-arm64.apk",
+    for extra in ["cadcraft-0.22.1-android-arm64.apk", "deckcraft-0.20.0-android-arm64.apk", "figcraft-0.21.0-android-arm64.apk",
                   "vectorcraft-0.27.0-android-arm64.apk", "photocraft-0.24.6-android-arm64.apk",
                   "pdfcraft-0.23.2-android-arm64.apk", "solidcraft-0.69.1-android-arm64.apk"]:
         if (suite_repo, suite_tag, extra) not in targets:
