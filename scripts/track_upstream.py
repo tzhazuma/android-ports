@@ -626,6 +626,7 @@ def render_report(cur: dict[str, Any], changes: list[str], first_run: bool, erro
         f"- 检查时间（UTC）：`{cur['checked_at']}`",
         f"- 状态模式：{'首次建立基线（后续仅报告增量变化）' if first_run else '与上次已提交状态对比'}",
         f"- 本次检测到的上游增量变化数：**{len(changes)}**",
+        f"- 当前未移植新候选数（ArtCraft 在线目录内无 Android 覆盖目录的应用）：**{sum(1 for r in cur['craft_catalog'] if not r['covered'])}**",
         "",
         "## 1. 本次增量变化",
         "",
@@ -651,8 +652,11 @@ def render_report(cur: dict[str, Any], changes: list[str], first_run: bool, erro
         )
         rel = (r.get("release") or {}).get("tag") or "—"
         tags = f" / 最新 tag: `{r['tags'][0]}`" if r.get("tags") else ""
+        extra_note = ""
+        if r.get("pin_delta") and r["pin_delta"].get("commits_since_pin") is not None:
+            extra_note = f" 距行为参考提交 `+{r['pin_delta']['commits_since_pin']}` 个上游提交。"
         lines.append(
-            f"| `{r['port_repo']}` | `{r['repo']}` | {brs}{tags} | `{rel}` | `{r.get('cargo_version') or '—'}` | {r.get('port_notes', '')} |"
+            f"| `{r['port_repo']}` | `{r['repo']}` | {brs}{tags} | `{rel}` | `{r.get('cargo_version') or '—'}` | {r.get('port_notes', '')}{extra_note} |"
         )
 
     lines += [

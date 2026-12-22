@@ -95,7 +95,7 @@
     },
     "catalog:cadcraft": {
       "cargo_version": "0.22.1",
-      "head_sha": "e114cfc7796db64621fa7f9352fbd52aee4733fe",
+      "head_sha": "93abbfb58a6c8b97a79dc7ede9bf5bc47c9aae60",
       "release_tag": "v0.22.1",
       "repo": "storytold/cadcraft"
     },
@@ -119,7 +119,7 @@
     },
     "catalog:effectcraft": {
       "cargo_version": "0.27.1",
-      "head_sha": "a9827ab7cd514ea118e6c209c739337e0542e087",
+      "head_sha": "b7fe108cc4b9cf8a2ed60b5f21c292093aff28a2",
       "release_tag": "v0.27.0",
       "repo": "storytold/effectcraft"
     },
@@ -143,13 +143,13 @@
     },
     "catalog:lightcraft": {
       "cargo_version": "0.23.0",
-      "head_sha": "46ac78fbb97bf8964112b6cedf955d70ef52ea93",
+      "head_sha": "11c7994e8615457e2fc67985415ff9259c3ab513",
       "release_tag": "v0.23.0",
       "repo": "storytold/lightcraft"
     },
     "catalog:loopcraft": {
       "cargo_version": "0.1.1",
-      "head_sha": "ba7087cd463962757705cae7af75df2564b8a7fd",
+      "head_sha": "17611dfabaf2f346406a8a5189d9c66ccb67a8c6",
       "release_tag": null,
       "repo": "storytold/loopcraft"
     },
@@ -173,19 +173,19 @@
     },
     "catalog:pdfcraft": {
       "cargo_version": "0.23.1",
-      "head_sha": "117c8e90e7280a5b58191c31057ab05bdaa286bc",
+      "head_sha": "e8278e3f0dcb727ffc73342faa849e8a189e68ad",
       "release_tag": "v0.23.2",
       "repo": "storytold/pdfcraft"
     },
     "catalog:photocraft": {
       "cargo_version": "0.24.6",
-      "head_sha": "e6f149831461d5fff3a09249df5351d24284a0cc",
+      "head_sha": "6c3c8d284690aa04b71df2b79a785ca617825fdd",
       "release_tag": "v0.24.6",
       "repo": "storytold/photocraft"
     },
     "catalog:solidcraft": {
       "cargo_version": "0.69.0",
-      "head_sha": "941dc67b0f5ec410246b8f7146861c65e193a211",
+      "head_sha": "6a0e7c23bcb2ac722e868d50070c0135e6f056e7",
       "release_tag": "v0.69.1",
       "repo": "tangency-labs/solidcraft"
     },
@@ -209,7 +209,7 @@
     },
     "catalog:vectorcraft": {
       "cargo_version": "0.25.3",
-      "head_sha": "0eccad161c357dec1153e9debc8d41bdb7b22262",
+      "head_sha": "c047d2413f04771ce11c1fc27e65b2e447d6ac61",
       "release_tag": "v0.27.0",
       "repo": "storytold/vectorcraft"
     },

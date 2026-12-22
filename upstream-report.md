@@ -1,13 +1,20 @@
 # 上游跟踪报告
 
-- 检查时间（UTC）：`2026-12-22T11:18:31.650493+00:00`
+- 检查时间（UTC）：`2026-12-22T12:01:58.143721+00:00`
 - 状态模式：与上次已提交状态对比
-- 本次检测到的上游增量变化数：**2**
+- 本次检测到的上游增量变化数：**8**
+- 当前未移植新候选数（ArtCraft 在线目录内无 Android 覆盖目录的应用）：**7**
 
 ## 1. 本次增量变化
 
-- `branch:tzhazuma/blender-android->blender/blender:main` 分支 HEAD 移动：`bfafc5274f` → `d812e05433`（2026-12-22 → 2026-12-22）GPU: Improve node graph building API
-- • `catalog:soundcraft`：HEAD `c8f9f4ad` → `e4bd4a8e`
+- • `catalog:cadcraft`：HEAD `e114cfc7` → `93abbfb5`
+- • `catalog:effectcraft`：HEAD `a9827ab7` → `b7fe108c`
+- • `catalog:lightcraft`：HEAD `46ac78fb` → `11c7994e`
+- • `catalog:loopcraft`：HEAD `ba7087cd` → `17611dfa`
+- • `catalog:pdfcraft`：HEAD `117c8e90` → `e8278e3f`
+- • `catalog:photocraft`：HEAD `e6f14983` → `6c3c8d28`
+- • `catalog:solidcraft`：HEAD `941dc67b` → `6a0e7c23`
+- • `catalog:vectorcraft`：HEAD `0eccad16` → `c047d241`
 
 ## 2. 各移植仓库对应的上游状态
 
@@ -22,7 +29,7 @@
 | `tzhazuma/gridcraft-android` | `storytold/gridcraft` | `main`: `0c0490b2` (2026-12-22) | `v0.20.0` | `0.20.0` |  |
 | `tzhazuma/homebrew-py` | `Homebrew/brew` | `main`: `a0c65db7` (2026-12-22) | `7.0.22` | `—` | homebrew-py also runs its own weekly track-upstream.yml |
 | `tzhazuma/homebrew-py` | `Homebrew/homebrew-core` | `main`: `ed6580be` (2026-12-22) | `—` | `—` | homebrew-py also runs its own weekly track-upstream.yml |
-| `tzhazuma/logisim-evolution-mobile` | `logisim-evolution/logisim-evolution` | `main`: `a0e318ca` (2026-12-22) | `v5.1.0` | `—` | Reference commit is behavioral reference for clean-room mobile model; check upstream drift |
+| `tzhazuma/logisim-evolution-mobile` | `logisim-evolution/logisim-evolution` | `main`: `a0e318ca` (2026-12-22) | `v5.1.0` | `—` | Reference commit is behavioral reference for clean-room mobile model; check upstream drift 距行为参考提交 `+24` 个上游提交。 |
 | `tzhazuma/octave-android` | `gnu-octave/octave` | `default`: `a03fc5bb` (2026-12-22) | `—` | `—` | Version authority is ftp.gnu.org tarball release (11.3.0 at baseline) |
 | `tzhazuma/termux-relocated-fixes` | `termux/termux-packages` | `master`: `1b27b62a` (2026-12-22) | `—` | `—` |  |
 | `tzhazuma/termux-relocated-fixes` | `termux/termux-tools` | `master`: `2fae61db` (2026-12-22) | `—` | `—` |  |
@@ -75,20 +82,20 @@
 |---|---|---|---|---|---|
 | `tzhazuma/FreeCAD` | `FreeCAD/FreeCAD` | 0 | 0 | ✅ 已同步 | — |
 | `tzhazuma/brew` | `Homebrew/brew` | 3 | 0 | ✅ 已同步 | — |
-| `tzhazuma/cadcraft` | `storytold/cadcraft` | 0 | 93 | 落后 | — |
+| `tzhazuma/cadcraft` | `storytold/cadcraft` | 0 | 0 | ✅ 已同步 | — |
 | `tzhazuma/craft-launcher` | `storytold/craft-launcher` | 0 | 0 | ✅ 已同步 | — |
 | `tzhazuma/deckcraft` | `storytold/deckcraft` | 0 | 0 | ✅ 已同步 | — |
 | `tzhazuma/deepseek-harness` | `deepseek-ai/deepseek-harness` | 0 | 0 | ✅ 已同步 | — |
 | `tzhazuma/designcraft` | `storytold/designcraft` | 0 | 2 | 落后 | — |
-| `tzhazuma/effectcraft` | `storytold/effectcraft` | 0 | 0 | ✅ 已同步 | — |
+| `tzhazuma/effectcraft` | `storytold/effectcraft` | 0 | 12 | 落后 | — |
 | `tzhazuma/figcraft` | `storytold/figcraft` | 0 | 0 | ✅ 已同步 | — |
 | `tzhazuma/filmcraft` | `storytold/filmcraft` | 0 | 0 | ✅ 已同步 | — |
 | `tzhazuma/gridcraft` | `storytold/gridcraft` | 0 | 0 | ✅ 已同步 | — |
-| `tzhazuma/lightcraft` | `storytold/lightcraft` | 0 | 6 | 落后 | — |
-| `tzhazuma/pdfcraft` | `storytold/pdfcraft` | 0 | 4 | 落后 | — |
-| `tzhazuma/photocraft` | `storytold/photocraft` | 0 | 0 | ✅ 已同步 | — |
-| `tzhazuma/soundcraft` | `storytold/soundcraft` | 0 | 2 | 落后 | — |
+| `tzhazuma/lightcraft` | `storytold/lightcraft` | 0 | 0 | ✅ 已同步 | — |
+| `tzhazuma/pdfcraft` | `storytold/pdfcraft` | 0 | 7 | 落后 | — |
+| `tzhazuma/photocraft` | `storytold/photocraft` | 0 | 101 | 落后 | — |
+| `tzhazuma/soundcraft` | `storytold/soundcraft` | 0 | 0 | ✅ 已同步 | — |
 | `tzhazuma/termux-packages` | `termux/termux-packages` | 0 | 0 | ✅ 已同步 | — |
 | `tzhazuma/termux-tools` | `termux/termux-tools` | 0 | 0 | ✅ 已同步 | — |
-| `tzhazuma/vectorcraft` | `storytold/vectorcraft` | 0 | 13 | 落后 | — |
+| `tzhazuma/vectorcraft` | `storytold/vectorcraft` | 0 | 77 | 落后 | — |
 | `tzhazuma/wordcraft` | `storytold/wordcraft` | 0 | 0 | ✅ 已同步 | — |
