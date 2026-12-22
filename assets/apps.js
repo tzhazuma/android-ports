@@ -59,26 +59,26 @@ window.APPS = [
   {
     id: "figcraft", name: "FigCraft", cat: "art", tag: "界面设计",
     desc: "界面与图标设计：画板、组件、约束布局，适合做 App 稿与设计系统。",
-    size: "63 MB", version: "0.18.2",
-    release: "https://github.com/tzhazuma/artcraft-android/releases/tag/android-v1"
+    size: "101 MB", version: "0.21.0",
+    release: "https://github.com/tzhazuma/artcraft-android/releases/tag/v2026.12.22"
   },
   {
     id: "designcraft", name: "DesignCraft", cat: "art", tag: "排版设计",
     desc: "多画板排版与印刷设计，支持出血、色彩配置与 PDF 输出。",
-    size: "92 MB", version: "0.21.1",
-    release: "https://github.com/tzhazuma/artcraft-android/releases/tag/android-v1"
+    size: "165 MB", version: "0.23.0",
+    release: "https://github.com/tzhazuma/artcraft-android/releases/tag/v2026.12.22"
   },
   {
     id: "deckcraft", name: "DeckCraft", cat: "art", tag: "演示",
     desc: "演示文稿编辑：主题模板、母版、逐页排版，可导出与放映。",
-    size: "49 MB", version: "0.19.1",
-    release: "https://github.com/tzhazuma/artcraft-android/releases/tag/android-v1"
+    size: "58 MB", version: "0.20.0",
+    release: "https://github.com/tzhazuma/artcraft-android/releases/tag/v2026.12.22"
   },
   {
     id: "cadcraft", name: "CADCraft", cat: "art", tag: "CAD",
     desc: "二维工程制图：精确捕捉、尺寸标注、图层与线型，输出 DXF。",
-    size: "39 MB", version: "0.21.1",
-    release: "https://github.com/tzhazuma/artcraft-android/releases/tag/android-v1"
+    size: "66 MB", version: "0.22.1",
+    release: "https://github.com/tzhazuma/artcraft-android/releases/tag/v2026.12.22"
   },
   {
     id: "wordcraft", name: "WordCraft", cat: "art", tag: "文档",
@@ -95,8 +95,8 @@ window.APPS = [
   {
     id: "soundcraft", name: "SoundCraft", cat: "art", tag: "音频",
     desc: "多轨音频编辑：波形剪辑、淡入淡出、混音导出。",
-    size: "33 MB", version: "0.20.2",
-    release: "https://github.com/tzhazuma/artcraft-android/releases/tag/android-v1"
+    size: "47 MB", version: "0.21.0",
+    release: "https://github.com/tzhazuma/artcraft-android/releases/tag/v2026.12.22"
   },
   {
     id: "filmcraft", name: "FilmCraft", cat: "art", tag: "视频",
