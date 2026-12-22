@@ -27,9 +27,9 @@ window.APPS = [
   },
   {
     id: "dsh", name: "DeepSeek Harness", cat: "dev", tag: "AI 终端",
-    desc: "DeepSeek Harness 原生 Android 客户端：完整 agent 会话与工具系统。自带 Termux 用户态与 proot + Ubuntu 26.04，无需外部 Termux；工具链含 python / clang / go / rust / java / git / ssh / adb",
-    size: "136 MB", version: "0.1.0",
-    release: "https://github.com/tzhazuma/dsh-android/releases/tag/android-v2"
+    desc: "DeepSeek Harness 原生 Android 客户端：完整 agent 会话与工具系统。自带 Termux 用户态与 proot + Ubuntu rootfs，无需外部 Termux；内置工具链含 python / clang / go / rust / java / git / ssh / adb。对齐上游 @deepseek-ai/dsh 0.3.0-rc.4",
+    size: "243 MB", version: "0.3.0-rc.4",
+    release: "https://github.com/tzhazuma/dsh-android/releases/tag/v0.3.0-rc.4"
   },
 
   {
