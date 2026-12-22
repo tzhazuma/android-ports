@@ -88,9 +88,9 @@ window.APPS = [
   },
   {
     id: "gridcraft", name: "GridCraft", cat: "art", tag: "表格",
-    desc: "电子表格：公式引擎、单元格格式、图表与 CSV 互导。",
-    size: "40 MB", version: "0.19.2",
-    release: "https://github.com/tzhazuma/artcraft-android/releases/tag/android-v1"
+    desc: "电子表格：公式引擎、单元格格式、图表与 CSV 互导。原生 arm64 Android 移植，已对齐上游 v0.20.0 并在 Linux CI 交叉编译验证（首页链接指向独立移植仓库的最新构建）。",
+    size: "55 MB", version: "0.20.0",
+    release: "https://github.com/tzhazuma/gridcraft-android/releases/tag/v0.20.0"
   },
   {
     id: "soundcraft", name: "SoundCraft", cat: "art", tag: "音频",
