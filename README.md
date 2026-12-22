@@ -19,6 +19,7 @@ Android 桌面级应用原生移植集合的主页与上游跟踪中心。
 - `tzhazuma/artcraft-mobile-port` — ArtCraft 移动端移植笔记、实验代码与补丁
 - `tzhazuma/craft-launcher-android` — 独立 ArtCraft Launcher Android 移植
 - `tzhazuma/gridcraft-android` — 独立 GridCraft Android 移植
+- `tzhazuma/notecraft-android` — NoteCraft 社区笔记应用 Android 移植构建（上游官方 `android/` 原生工程交叉编译，含持久签名密钥）
 - `tzhazuma/logisim-evolution-mobile` — Logisim Evolution Android / HarmonyOS 移植（原清单未列入，已纳入跟踪）
 - `tzhazuma/termux-relocated-fixes` — 供 `vscode-android` / `dsh-android` 使用的 Termux 重定位 prefix 修复（配套仓库，已纳入跟踪）
 

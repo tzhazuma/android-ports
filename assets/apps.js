@@ -133,5 +133,11 @@ window.APPS = [
     desc: "Logisim Evolution 原生移动端移植：触控电路编辑、四态信号仿真、.circ 工程读写与系统文件选择器。本链接为 Linux 工具链重编译构建（源码版本 1.0.0），行为参考基线见仓库文档。",
     size: "3.8 MB", version: "1.0.0",
     release: "https://github.com/tzhazuma/logisim-evolution-mobile/releases/tag/v1.0.0-r2"
+  },
+  {
+    id: "notecraft", name: "NoteCraft", cat: "art", tag: "笔记",
+    desc: "开源 OneNote 风格笔记应用，纯 Rust 编写，笔记以普通文件夹与文件存于本机，支持手写绘图与多语言。使用上游官方 android 原生工程交叉编译（上游 v0.0.42）",
+    size: "132 MB", version: "0.0.42",
+    release: "https://github.com/tzhazuma/notecraft-android/releases/tag/v0.0.42"
   }
 ];
