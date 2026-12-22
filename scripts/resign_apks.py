@@ -213,8 +213,30 @@ def main():
         ("tzhazuma/craft-launcher-android", "v0.21.0", "ArtCraftLauncher-0.21.0-android-arm64.apk"),
     ]
 
-    touched = set()
-    results = []
+    planned_releases = [
+        ("tzhazuma/freecad-android", "v26.3-android", "FreeCAD-26.3-android-arm64.apk"),
+        ("tzhazuma/blender-android", "v5.3.0-alpha-android-2ca6aa7b28", "blender-5.3.0-alpha-android-arm64-v8a.apk"),
+        ("tzhazuma/octave-android", "v11.3.0-android", "Octave-11.3.0-android-arm64.apk"),
+    ]
+    extra_planned_results = []
+    all_rel_targets = {(r, t) for r, t, _ in targets}
+    for repo, tag, expected_name in planned_releases:
+        if (repo, tag) in all_rel_targets:
+            continue
+        try:
+            rel = api(f"repos/{repo}/releases/tags/{tag}")
+        except Exception as e:
+            extra_planned_results.append(f"RESULT status=RELEASE_NOT_YET repo={repo} tag={tag} err={str(e)[:80]!r}")
+            continue
+        all_rel_targets.add((repo, tag))
+        names = [a["name"] for a in rel.get("assets", []) if a["name"].endswith(".apk")]
+        if expected_name not in names:
+            names.append(expected_name)
+        for n in sorted(set(names)):
+            targets.append((repo, tag, n))
+
+    touched = {(r, t) for r, t, _ in targets}
+    results = list(extra_planned_results)
     for repo, tag, name in targets:
         try:
             rel = api(f"repos/{repo}/releases/tags/{tag}")
@@ -223,11 +245,13 @@ def main():
             line = f"RESULT status=EXCEPTION repo={repo} tag={tag} name={name} err={str(e)[:160]!r}"
         results.append(line)
         print(line, flush=True)
-        if "status=SIGNED_VERIFIED" in line or "status=DIGEST_RACE" in line:
-            touched.add((repo, tag))
 
     for repo, tag in sorted(touched):
-        ok = rebuild_sums(repo, tag)
+        try:
+            ok = rebuild_sums(repo, tag)
+        except Exception as e:
+            ok = False
+            print(f"SUMS_ERROR repo={repo} tag={tag} err={str(e)[:120]!r}", flush=True)
         print(f"SUMS_RELEASE repo={repo} tag={tag} ok={ok}", flush=True)
 
     summary = "\n".join(results)
