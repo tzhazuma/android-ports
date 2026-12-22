@@ -16,9 +16,9 @@
       "sha": "2ca6aa7b2800179e5e80ceff261168b274265e7a"
     },
     "branch:tzhazuma/blender-android->blender/blender:main": {
-      "date": "2026-12-22T09:43:34Z",
-      "message": "Fix #127683: Vertex groups lost when parenting to armature with linked data",
-      "sha": "bfafc5274f86293e0d9516afb1d4ce870e3a8e1c"
+      "date": "2026-12-22T11:06:22Z",
+      "message": "GPU: Improve node graph building API",
+      "sha": "d812e0543394c5b4ad2141769d70d7bdfa3e1eb0"
     },
     "branch:tzhazuma/craft-launcher-android->storytold/craft-launcher:main": {
       "date": "2026-12-19T23:15:54Z",
@@ -191,7 +191,7 @@
     },
     "catalog:soundcraft": {
       "cargo_version": "0.21.0",
-      "head_sha": "c8f9f4ad36d53d54e38568083bf012f8def0d027",
+      "head_sha": "e4bd4a8e9fb680140c120e62ccb257c5712511f5",
       "release_tag": "v0.21.0",
       "repo": "storytold/soundcraft"
     },

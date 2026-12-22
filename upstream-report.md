@@ -1,12 +1,13 @@
 # 上游跟踪报告
 
-- 检查时间（UTC）：`2026-12-22T11:16:09.691326+00:00`
-- 状态模式：首次建立基线（后续仅报告增量变化）
-- 本次检测到的上游增量变化数：**0**
+- 检查时间（UTC）：`2026-12-22T11:18:31.650493+00:00`
+- 状态模式：与上次已提交状态对比
+- 本次检测到的上游增量变化数：**2**
 
 ## 1. 本次增量变化
 
-自上次跟踪以来无新增变化（或首次建立基线）。
+- `branch:tzhazuma/blender-android->blender/blender:main` 分支 HEAD 移动：`bfafc5274f` → `d812e05433`（2026-12-22 → 2026-12-22）GPU: Improve node graph building API
+- • `catalog:soundcraft`：HEAD `c8f9f4ad` → `e4bd4a8e`
 
 ## 2. 各移植仓库对应的上游状态
 
@@ -14,7 +15,7 @@
 |---|---|---|---|---|---|
 | `tzhazuma/artcraft-android` | `storytold/craft-launcher` | `main`: `8430211c` (2026-12-19) | `v0.21.0` | `0.21.1` | Per-app upstreams come from launcher-catalog.toml in craft_catalog section |
 | `tzhazuma/artcraft-mobile-port` | `storytold/craft-launcher` | `main`: `8430211c` (2026-12-19) | `v0.21.0` | `0.21.1` | Guide + experimental patches; per-app catalog tracked above |
-| `tzhazuma/blender-android` | `blender/blender` | `android`: `2ca6aa7b` (2026-11-30)<br>`main`: `bfafc527` (2026-12-22) / 最新 tag: `v5.3.1` | `—` | `—` | Tracks official blender android branch and newest version tags |
+| `tzhazuma/blender-android` | `blender/blender` | `android`: `2ca6aa7b` (2026-11-30)<br>`main`: `d812e054` (2026-12-22) / 最新 tag: `v5.3.1` | `—` | `—` | Tracks official blender android branch and newest version tags |
 | `tzhazuma/craft-launcher-android` | `storytold/craft-launcher` | `main`: `8430211c` (2026-12-19) | `v0.21.0` | `0.21.1` |  |
 | `tzhazuma/dsh-android` | `deepseek-ai/deepseek-harness` | `master`: `9e7a0955` (2026-12-17) / 最新 tag: `dsh-v0.3.0-rc.4` | `—` | `—` | dsh ships pre-release tags (e.g. dsh-v0.3.0-rc.4); npm latest is authoritative |
 | `tzhazuma/freecad-android` | `FreeCAD/FreeCAD` | `main`: `27f8f8a5` (2026-12-22) | `26.3` | `—` | Compare FreeCAD release 26.3 and main HEAD; full APK needs Qt/OCCT prefix rebuild |
