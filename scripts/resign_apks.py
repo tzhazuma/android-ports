@@ -86,9 +86,16 @@ def find_suite_apk_from_artifact(target_name):
         return None
     cands.sort(key=lambda a: a.get("created_at", ""), reverse=True)
     a0 = cands[0]
+    run_id = (a0.get("workflow_run") or {}).get("id") or a0.get("run_id") or a0.get("workflow_run_id")
+    if not run_id:
+        return None
     d = tempfile.mkdtemp(prefix="art-")
-    p = subprocess.run(["gh", "run", "download", str(a0["run_id"]), "-R", "tzhazuma/artcraft-android",
-                        "-n", a0["name"], "-D", d], env=ENV, capture_output=True, text=True, timeout=300)
+    try:
+        p = subprocess.run(["gh", "run", "download", str(run_id), "-R", "tzhazuma/artcraft-android",
+                            "-n", a0["name"], "-D", d], env=ENV, capture_output=True, text=True, timeout=300)
+    except Exception:
+        shutil.rmtree(d, ignore_errors=True)
+        return None
     if p.returncode != 0:
         shutil.rmtree(d, ignore_errors=True)
         return None
@@ -193,8 +200,11 @@ def main():
     touched = set()
     results = []
     for repo, tag, name in targets:
-        rel = api(f"repos/{repo}/releases/tags/{tag}")
-        line = process_asset(repo, tag, name, rel.get("assets", []))
+        try:
+            rel = api(f"repos/{repo}/releases/tags/{tag}")
+            line = process_asset(repo, tag, name, rel.get("assets", []))
+        except Exception as e:
+            line = f"RESULT status=EXCEPTION repo={repo} tag={tag} name={name} err={str(e)[:160]!r}"
         results.append(line)
         print(line, flush=True)
         if "status=SIGNED_VERIFIED" in line or "status=DIGEST_RACE" in line:
