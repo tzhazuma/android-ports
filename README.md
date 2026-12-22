@@ -7,7 +7,7 @@ Android 桌面级应用原生移植集合的主页与上游跟踪中心。
 
 ## 已跟踪的移植仓库
 
-主页上 21 个已发布应用对应的源码仓库，外加通过本仓库关联发现并纳入跟踪的仓库：
+主页上的已发布应用对应的源码仓库，外加通过本仓库关联发现并纳入跟踪的仓库：
 
 - `tzhazuma/homebrew-py` — Homebrew 核心功能的 Python 重实现（跟踪 `Homebrew/brew`、`Homebrew/homebrew-core`；仓库内另有每周 `track-upstream.yml`）
 - `tzhazuma/freecad-android` — FreeCAD Android 移植

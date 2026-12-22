@@ -127,5 +127,11 @@ window.APPS = [
     desc: "PDF 阅读与编辑：页面组织、注释、表单与导出。",
     size: "59 MB", version: "0.13.0",
     release: "https://github.com/tzhazuma/artcraft-android/releases/tag/android-v1"
+  },
+  {
+    id: "logisim", name: "Logisim Evolution", cat: "dev", tag: "数字电路",
+    desc: "Logisim Evolution 原生移动端移植：触控电路编辑、四态信号仿真、.circ 工程读写与系统文件选择器。本链接为 Linux 工具链重编译构建（源码版本 1.0.0），行为参考基线见仓库文档。",
+    size: "3.8 MB", version: "1.0.0",
+    release: "https://github.com/tzhazuma/logisim-evolution-mobile/releases/tag/v1.0.0-r2"
   }
 ];
