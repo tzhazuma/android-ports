@@ -86,9 +86,7 @@ class Client:
             if payload is not None:
                 cmd += ["-H", "Content-Type: application/json", "--data-binary", json.dumps(payload)]
             cmd.append(url)
-            clean_env = {k: v for k, v in os.environ.items()
-                         if k.lower() not in ("http_proxy", "https_proxy", "all_proxy", "no_proxy")
-                         and k not in ("NO_PROXY",)}
+            clean_env = dict(os.environ)
             try:
                 p = subprocess.run(cmd, capture_output=True, timeout=per_timeout + 10, env=clean_env)
                 out = p.stdout.decode("utf-8", errors="replace")
