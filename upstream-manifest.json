@@ -11,7 +11,8 @@
     },
     "standalone_port_repos": {
       "gridcraft": "tzhazuma/gridcraft-android",
-      "craft-launcher": "tzhazuma/craft-launcher-android"
+      "craft-launcher": "tzhazuma/craft-launcher-android",
+      "notecraft": "tzhazuma/notecraft-android"
     }
   },
   "port_upstreams": [
@@ -100,6 +101,13 @@
         }
       ],
       "notes": "Reference commit is behavioral reference for clean-room mobile model; check upstream drift"
+    },
+    {
+      "port_repo": "tzhazuma/notecraft-android",
+      "upstreams": [
+        {"repo": "AlienTechSoftware/notecraft", "branches": ["main"], "release": true, "cargo_paths": ["Cargo.toml"]}
+      ],
+      "notes": "Community NoteCraft app from launcher catalog (package com.alientechsoftware.notecraft); official upstream android/ crate build"
     },
     {
       "port_repo": "tzhazuma/termux-relocated-fixes",
