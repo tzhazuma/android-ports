@@ -73,40 +73,52 @@ def rebuild_sums(repo, tag):
     return ok
 
 
+def find_apk_from_artifacts(repo, name_filters, target_name):
+    """Download candidate non-expired artifacts newest-first until one contains a .apk."""
+    import zipfile
+    art_list = api(f"repos/{repo}/actions/artifacts?per_page=100")
+    cands = []
+    for a in art_list.get("artifacts", []):
+        if a.get("expired"):
+            continue
+        an = a.get("name", "")
+        if any(f in an for f in name_filters):
+            cands.append(a)
+    cands.sort(key=lambda a: a.get("created_at", ""), reverse=True)
+    for a0 in cands[:15]:
+        d = tempfile.mkdtemp(prefix="art-")
+        zpath = pathlib.Path(d) / "a.zip"
+        try:
+            with open(zpath, "wb") as wf:
+                p = subprocess.run(["gh", "api", f"repos/{repo}/actions/artifacts/{a0['id']}/zip"],
+                                   env=ENV, stdout=wf, stderr=subprocess.PIPE, timeout=300)
+            if p.returncode != 0 or not zipfile.is_zipfile(zpath):
+                shutil.rmtree(d, ignore_errors=True)
+                continue
+            with zipfile.ZipFile(zpath) as zf:
+                members = [n for n in zf.namelist() if n.endswith(".apk") and not n.endswith("/")]
+                if not members:
+                    shutil.rmtree(d, ignore_errors=True)
+                    continue
+                # prefer asset target name or largest apk
+                members.sort(key=lambda n: (0 if pathlib.PurePosixPath(n).name == target_name else 1, -zf.getinfo(n).file_size))
+                data = zf.read(members[0])
+            keep = pathlib.Path(f"/tmp/src-{target_name}")
+            keep.write_bytes(data)
+            shutil.rmtree(d, ignore_errors=True)
+            return keep
+        except Exception:
+            shutil.rmtree(d, ignore_errors=True)
+            continue
+    return None
+
+
 def find_suite_apk_from_artifact(target_name):
     m = re.match(r"^(.+)-\d+\.\d+", target_name)
     if not m:
         return None
     stem = m.group(1)
-    art_list = api("repos/tzhazuma/artcraft-android/actions/artifacts?per_page=100")
-    cands = [a for a in art_list.get("artifacts", []) if a.get("name", "").startswith("suite-" + stem) and not a.get("expired")]
-    if not cands:
-        cands = [a for a in art_list.get("artifacts", []) if stem in a.get("name", "") and not a.get("expired")]
-    if not cands:
-        return None
-    cands.sort(key=lambda a: a.get("created_at", ""), reverse=True)
-    a0 = cands[0]
-    run_id = (a0.get("workflow_run") or {}).get("id") or a0.get("run_id") or a0.get("workflow_run_id")
-    if not run_id:
-        return None
-    d = tempfile.mkdtemp(prefix="art-")
-    try:
-        p = subprocess.run(["gh", "run", "download", str(run_id), "-R", "tzhazuma/artcraft-android",
-                            "-n", a0["name"], "-D", d], env=ENV, capture_output=True, text=True, timeout=300)
-    except Exception:
-        shutil.rmtree(d, ignore_errors=True)
-        return None
-    if p.returncode != 0:
-        shutil.rmtree(d, ignore_errors=True)
-        return None
-    apks = list(pathlib.Path(d).rglob("*.apk"))
-    if apks:
-        keep = pathlib.Path(f"/tmp/src-{target_name}")
-        shutil.copy2(apks[0], keep)
-        shutil.rmtree(d, ignore_errors=True)
-        return keep
-    shutil.rmtree(d, ignore_errors=True)
-    return None
+    return find_apk_from_artifacts("tzhazuma/artcraft-android", [f"suite-{stem}", stem], target_name)
 
 
 def process_asset(repo, tag, name, rel_assets):
@@ -121,6 +133,10 @@ def process_asset(repo, tag, name, rel_assets):
                 src = cand
         elif repo == "tzhazuma/artcraft-android" and tag == "v2026.12.22":
             src = find_suite_apk_from_artifact(name)
+        elif repo == "tzhazuma/vscode-android":
+            src = find_apk_from_artifacts(repo, ["VSCode-android-"], name)
+        elif repo == "tzhazuma/dsh-android":
+            src = find_apk_from_artifacts(repo, ["dsh"], name)
         if src is None or not pathlib.Path(src).exists():
             return f"RESULT status=MISSING_SOURCE repo={repo} tag={tag} name={name}"
 
