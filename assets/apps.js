@@ -41,14 +41,14 @@ window.APPS = [
   {
     id: "mailcraft", name: "MailCraft", cat: "art", tag: "邮件",
     desc: "社区应用：邮件、日历、联系人与待办。文件夹／收件箱／阅读三栏，会话、规则、查询语言搜索，HTML 邮件不执行任何内容；IMAP 与 SMTP 收发（含 Microsoft 365 走 IMAP + OAuth 登录）。",
-    size: "40 MB", version: "0.13.0",
-    release: "https://github.com/tzhazuma/artcraft-android/releases/tag/android-v1"
+    size: "76 MB", version: "0.18.0",
+    release: "https://github.com/tzhazuma/artcraft-android/releases/tag/v2026.12.22"
   },
   {
     id: "artcraftlauncher", name: "ArtCraft Launcher", cat: "art", tag: "启动器",
-    desc: "13 个 Craft 应用的统一入口：扫描已安装的应用、直接启动，未安装的跳转到下载页。它本身不做创作，是把这一套串起来的那一层。",
-    size: "25 MB", version: "0.19.6",
-    release: "https://github.com/tzhazuma/artcraft-android/releases/tag/android-v1"
+    desc: "Craft 系列应用的统一入口：扫描已安装的应用、直接启动，未安装的跳转到下载页。它本身不做创作，是把这一套串起来的那一层。",
+    size: "33 MB", version: "0.21.0",
+    release: "https://github.com/tzhazuma/craft-launcher-android/releases/tag/v0.21.0"
   },
   {
     id: "vectorcraft", name: "VectorCraft", cat: "art", tag: "矢量",
@@ -83,14 +83,14 @@ window.APPS = [
   {
     id: "wordcraft", name: "WordCraft", cat: "art", tag: "文档",
     desc: "富文本与长文档写作：样式、目录、脚注，支持导出 DOCX / PDF。",
-    size: "67 MB", version: "0.19.1",
-    release: "https://github.com/tzhazuma/artcraft-android/releases/tag/android-v1"
+    size: "172 MB", version: "0.21.0",
+    release: "https://github.com/tzhazuma/artcraft-android/releases/tag/v2026.12.22"
   },
   {
     id: "gridcraft", name: "GridCraft", cat: "art", tag: "表格",
     desc: "电子表格：公式引擎、单元格格式、图表与 CSV 互导。原生 arm64 Android 移植，已对齐上游 v0.20.0 并在 Linux CI 交叉编译验证（首页链接指向独立移植仓库的最新构建）。",
     size: "55 MB", version: "0.20.0",
-    release: "https://github.com/tzhazuma/gridcraft-android/releases/tag/v0.20.0"
+    release: "https://github.com/tzhazuma/artcraft-android/releases/tag/v2026.12.22"
   },
   {
     id: "soundcraft", name: "SoundCraft", cat: "art", tag: "音频",
@@ -101,14 +101,14 @@ window.APPS = [
   {
     id: "filmcraft", name: "FilmCraft", cat: "art", tag: "视频",
     desc: "视频剪辑：时间线、片段裁剪、转场与字幕。",
-    size: "48 MB", version: "0.12.1",
-    release: "https://github.com/tzhazuma/artcraft-android/releases/tag/android-v1"
+    size: "70 MB", version: "0.21.1",
+    release: "https://github.com/tzhazuma/artcraft-android/releases/tag/v2026.12.22"
   },
   {
     id: "lightcraft", name: "LightCraft", cat: "art", tag: "修图",
     desc: "照片调色：曲线、色阶、HSL、局部调整，支持 RAW 流程。",
-    size: "50 MB", version: "0.13.0",
-    release: "https://github.com/tzhazuma/artcraft-android/releases/tag/android-v1"
+    size: "94 MB", version: "0.23.0",
+    release: "https://github.com/tzhazuma/artcraft-android/releases/tag/v2026.12.22"
   },
   {
     id: "photocraft", name: "PhotoCraft", cat: "art", tag: "照片",
@@ -119,8 +119,8 @@ window.APPS = [
   {
     id: "effectcraft", name: "EffectCraft", cat: "art", tag: "特效",
     desc: "节点式合成与特效：图层树、关键帧动画、粒子与光效。",
-    size: "70 MB", version: "0.16.1",
-    release: "https://github.com/tzhazuma/artcraft-android/releases/tag/android-v1"
+    size: "116 MB", version: "0.27.0",
+    release: "https://github.com/tzhazuma/artcraft-android/releases/tag/v2026.12.22"
   },
   {
     id: "printcraft", name: "PrintCraft", cat: "art", tag: "PDF",
