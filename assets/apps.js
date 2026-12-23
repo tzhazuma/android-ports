@@ -47,8 +47,8 @@ window.APPS = [
   {
     id: "artcraftlauncher", name: "ArtCraft Launcher", cat: "art", tag: "启动器",
     desc: "Craft 系列应用的统一入口：扫描已安装的应用、直接启动，未安装的跳转到下载页。它本身不做创作，是把这一套串起来的那一层。",
-    size: "33 MB", version: "0.21.0",
-    release: "https://github.com/tzhazuma/craft-launcher-android/releases/tag/v0.21.0"
+    size: "37 MB", version: "0.21.1",
+    release: "https://github.com/tzhazuma/craft-launcher-android/releases/tag/v0.21.1"
   },
   {
     id: "vectorcraft", name: "VectorCraft", cat: "art", tag: "矢量",
