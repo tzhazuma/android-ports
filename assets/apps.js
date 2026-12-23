@@ -10,14 +10,14 @@ window.APPS = [
   {
     id: "blender", name: "Blender", cat: "pro", tag: "3D",
     desc: "Blender 5.3 alpha 原生运行：3D 视口、大纲、属性、时间线全部渲染，支持打开与保存 .blend。",
-    size: "307 MB", version: "5.3.0-alpha",
-    release: "https://github.com/tzhazuma/blender-android/releases/tag/android-v2"
+    size: "293 MB", version: "5.3.0-alpha",
+    release: "https://github.com/tzhazuma/blender-android/releases/tag/v5.3.0-alpha-android-2ca6aa7b28"
   },
   {
     id: "octave", name: "GNU Octave", cat: "pro", tag: "科学计算",
-    desc: "GNU Octave 11.3.0 的完整 Qt 图形界面：Command Window、File Browser、Workspace、Command History、Documentation、**编辑器**全部可用。编辑器支持行号、语法高亮、UTF-8 编码与行列状态栏，打开/保存走 Android 系统文件选择器。支持屏幕旋转与返回键退出确认",
-    size: "191 MB", version: "0.2.0",
-    release: "https://github.com/tzhazuma/octave-android/releases/tag/v0.2.0"
+    desc: "GNU Octave 11.3.0 Qt 6 图形界面：Command Window、File Browser、Workspace、Command History、Documentation 与 gl4es OpenGL 绘图。本可复现 CI 构建未启用 QScintilla（内置编辑器为纯文本编辑、无语法高亮），也未开启 HDF5/SuiteSparse 等可选依赖；未做真机运行测试。",
+    size: "197 MB", version: "11.3.0",
+    release: "https://github.com/tzhazuma/octave-android/releases/tag/v11.3.0-android"
   },
   {
     id: "vscode", name: "VS Code", cat: "dev", tag: "编辑器",
@@ -53,8 +53,8 @@ window.APPS = [
   {
     id: "vectorcraft", name: "VectorCraft", cat: "art", tag: "矢量",
     desc: "桌面级矢量编辑器：贝塞尔与节点编辑、图层、渐变、路径效果、PDF/SVG 导出。",
-    size: "116 MB", version: "0.24.2",
-    release: "https://github.com/tzhazuma/artcraft-android/releases/tag/android-v1"
+    size: "323 MB", version: "0.27.0",
+    release: "https://github.com/tzhazuma/artcraft-android/releases/tag/v2026.12.22"
   },
   {
     id: "figcraft", name: "FigCraft", cat: "art", tag: "界面设计",
@@ -113,8 +113,8 @@ window.APPS = [
   {
     id: "photocraft", name: "PhotoCraft", cat: "art", tag: "照片",
     desc: "图层式图像处理：选区、蒙版、混合模式与滤镜。",
-    size: "63 MB", version: "0.15.1",
-    release: "https://github.com/tzhazuma/artcraft-android/releases/tag/android-v1"
+    size: "202 MB", version: "0.24.6",
+    release: "https://github.com/tzhazuma/artcraft-android/releases/tag/v2026.12.22"
   },
   {
     id: "effectcraft", name: "EffectCraft", cat: "art", tag: "特效",
@@ -125,8 +125,8 @@ window.APPS = [
   {
     id: "printcraft", name: "PrintCraft", cat: "art", tag: "PDF",
     desc: "PDF 阅读与编辑：页面组织、注释、表单与导出。",
-    size: "59 MB", version: "0.13.0",
-    release: "https://github.com/tzhazuma/artcraft-android/releases/tag/android-v1"
+    size: "145 MB", version: "0.23.2",
+    release: "https://github.com/tzhazuma/artcraft-android/releases/tag/v2026.12.22"
   },
   {
     id: "logisim", name: "Logisim Evolution", cat: "dev", tag: "数字电路",

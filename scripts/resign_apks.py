@@ -200,7 +200,7 @@ def main():
     # Also include expected suite APK names currently known (in case missing due earlier clobber)
     for extra in ["cadcraft-0.22.1-android-arm64.apk", "deckcraft-0.20.0-android-arm64.apk", "figcraft-0.21.0-android-arm64.apk",
                   "vectorcraft-0.27.0-android-arm64.apk", "photocraft-0.24.6-android-arm64.apk",
-                  "pdfcraft-0.23.2-android-arm64.apk", "solidcraft-0.69.1-android-arm64.apk"]:
+                  "pdfcraft-0.23.2-android-arm64.apk", "solidcraft-0.69.1-android-arm64.apk", "solidcraft-0.70.0-android-arm64.apk"]:
         if (suite_repo, suite_tag, extra) not in targets:
             targets.append((suite_repo, suite_tag, extra))
 
@@ -217,6 +217,7 @@ def main():
         ("tzhazuma/freecad-android", "v26.3-android", "FreeCAD-26.3-android-arm64.apk"),
         ("tzhazuma/blender-android", "v5.3.0-alpha-android-2ca6aa7b28", "blender-5.3.0-alpha-android-arm64-v8a.apk"),
         ("tzhazuma/octave-android", "v11.3.0-android", "Octave-11.3.0-android-arm64.apk"),
+        ("tzhazuma/craft-launcher-android", "v0.21.1", "ArtCraftLauncher-0.21.1-android-arm64.apk"),
     ]
     extra_planned_results = []
     all_rel_targets = {(r, t) for r, t, _ in targets}
