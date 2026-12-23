@@ -100,9 +100,11 @@ def find_apk_from_artifacts(repo, name_filters, target_name):
                 if not members:
                     shutil.rmtree(d, ignore_errors=True)
                     continue
-                # prefer asset target name or largest apk
-                members.sort(key=lambda n: (0 if pathlib.PurePosixPath(n).name == target_name else 1, -zf.getinfo(n).file_size))
-                data = zf.read(members[0])
+                exact = [n for n in members if pathlib.PurePosixPath(n).name == target_name]
+                if not exact:
+                    shutil.rmtree(d, ignore_errors=True)
+                    continue
+                data = zf.read(exact[0])
             keep = pathlib.Path(f"/tmp/src-{target_name}")
             keep.write_bytes(data)
             shutil.rmtree(d, ignore_errors=True)
@@ -200,7 +202,7 @@ def main():
     # Also include expected suite APK names currently known (in case missing due earlier clobber)
     for extra in ["cadcraft-0.22.1-android-arm64.apk", "deckcraft-0.20.0-android-arm64.apk", "figcraft-0.21.0-android-arm64.apk",
                   "vectorcraft-0.27.0-android-arm64.apk", "photocraft-0.24.6-android-arm64.apk",
-                  "pdfcraft-0.23.2-android-arm64.apk", "solidcraft-0.69.1-android-arm64.apk", "solidcraft-0.70.0-android-arm64.apk"]:
+                  "pdfcraft-0.23.2-android-arm64.apk", "solidcraft-0.70.0-android-arm64.apk"]:
         if (suite_repo, suite_tag, extra) not in targets:
             targets.append((suite_repo, suite_tag, extra))
 
