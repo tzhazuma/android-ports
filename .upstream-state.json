@@ -84,7 +84,7 @@
       "version": "0.21.2"
     },
     "cargo:tzhazuma/artcraft-mobile-port->storytold/craft-launcher": {
-      "version": "0.21.1"
+      "version": "0.21.2"
     },
     "cargo:tzhazuma/craft-launcher-android->storytold/craft-launcher": {
       "version": "0.21.2"
@@ -103,13 +103,13 @@
     },
     "catalog:boxcraft": {
       "cargo_version": "0.1.0",
-      "head_sha": "73d8926778ba692beeea46a190ed3d6b2f82ba6e",
+      "head_sha": "07c0f8cb2acdad8cdb9418b103e84eb1f4df995d",
       "release_tag": null,
       "repo": "storytold/boxcraft"
     },
     "catalog:cadcraft": {
       "cargo_version": "0.22.1",
-      "head_sha": "3f4eefcbc55db3fb3e96a109894d059560d98869",
+      "head_sha": "1b1efe63a3e4cce3e280f6a88f1007d9638a7bff",
       "release_tag": "v0.22.1",
       "repo": "storytold/cadcraft"
     },
@@ -127,7 +127,7 @@
     },
     "catalog:designcraft": {
       "cargo_version": "0.23.0",
-      "head_sha": "d0e508ba117a85bc37c4b80c262e79424e8d7342",
+      "head_sha": "7676a8180a1937e5739d8403ed7bf9670fbd8f7d",
       "release_tag": "v0.23.0",
       "repo": "storytold/designcraft"
     },
@@ -139,7 +139,7 @@
     },
     "catalog:figcraft": {
       "cargo_version": "0.21.0",
-      "head_sha": "ae29d1c355dc6ab5505130ea633d5b1e25fd05b2",
+      "head_sha": "017c3492eaedc2a3e572720377f04f38a38a2323",
       "release_tag": "v0.21.0",
       "repo": "storytold/figcraft"
     },
@@ -193,7 +193,7 @@
     },
     "catalog:photocraft": {
       "cargo_version": "0.24.6",
-      "head_sha": "27daf5bb780c61197d7b8896650b0762cba1c742",
+      "head_sha": "bc2c8a328de4394939c73daeea137fd63ec7769d",
       "release_tag": "v0.24.6",
       "repo": "storytold/photocraft"
     },
@@ -223,13 +223,13 @@
     },
     "catalog:vectorcraft": {
       "cargo_version": "0.25.3",
-      "head_sha": "9394610f289141dc104a5cd9c7144ddd59c8011f",
+      "head_sha": "a45786ef22b149170552313d8d23faae3783848d",
       "release_tag": "v0.27.0",
       "repo": "storytold/vectorcraft"
     },
     "catalog:wordcraft": {
       "cargo_version": "0.22.0",
-      "head_sha": "500d00048df5347924bb2d1c4c3221568e957bfc",
+      "head_sha": "7ff9d95f7778e0a37aa6c3bea8da473232c4bdd6",
       "release_tag": "v0.22.0",
       "repo": "storytold/wordcraft"
     },
