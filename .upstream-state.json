@@ -1,14 +1,14 @@
 {
   "entries": {
     "branch:tzhazuma/artcraft-android->storytold/craft-launcher:main": {
-      "date": "2026-12-23T16:51:56Z",
-      "message": "Merge pull request #2207 from storytold/feat/theme-save-name",
-      "sha": "7dfc96421ad9efc33f08d97b41e1c6de96ddb0e3"
+      "date": "2026-12-24T00:16:01Z",
+      "message": "Merge pull request #2217 from storytold/release",
+      "sha": "c2b16adb15e9240e2e7529e25253d1699dd9d02a"
     },
     "branch:tzhazuma/artcraft-mobile-port->storytold/craft-launcher:main": {
-      "date": "2026-12-23T16:51:56Z",
-      "message": "Merge pull request #2207 from storytold/feat/theme-save-name",
-      "sha": "7dfc96421ad9efc33f08d97b41e1c6de96ddb0e3"
+      "date": "2026-12-24T00:16:01Z",
+      "message": "Merge pull request #2217 from storytold/release",
+      "sha": "c2b16adb15e9240e2e7529e25253d1699dd9d02a"
     },
     "branch:tzhazuma/blender-android->blender/blender:android": {
       "date": "2026-11-30T09:39:03Z",
@@ -21,9 +21,9 @@
       "sha": "fd544825489ae00bc60451a5adcd85de71648eef"
     },
     "branch:tzhazuma/craft-launcher-android->storytold/craft-launcher:main": {
-      "date": "2026-12-23T16:51:56Z",
-      "message": "Merge pull request #2207 from storytold/feat/theme-save-name",
-      "sha": "7dfc96421ad9efc33f08d97b41e1c6de96ddb0e3"
+      "date": "2026-12-24T00:16:01Z",
+      "message": "Merge pull request #2217 from storytold/release",
+      "sha": "c2b16adb15e9240e2e7529e25253d1699dd9d02a"
     },
     "branch:tzhazuma/dsh-android->deepseek-ai/deepseek-harness:master": {
       "date": "2026-12-23T13:11:00Z",
@@ -31,24 +31,24 @@
       "sha": "e018ed8b99eca2bef24dcd5299146e4e9ab002c4"
     },
     "branch:tzhazuma/freecad-android->FreeCAD/FreeCAD:main": {
-      "date": "2026-12-22T23:02:38Z",
-      "message": "Merge pull request #35229 from tonyalaribe/macos-qt-6.12.1-a11y-crash",
-      "sha": "984d1a33846ac5a25c19596ccef3d646bb2f201d"
+      "date": "2026-12-23T20:09:55Z",
+      "message": "fix[Gui]: Restore SpaceMouse motion on protocol v0",
+      "sha": "c1bec82ead63129cc0c34ccffc351e6cd8364fea"
     },
     "branch:tzhazuma/gridcraft-android->storytold/gridcraft:main": {
-      "date": "2026-12-23T02:11:29Z",
-      "message": "Merge #4966 into main",
-      "sha": "c69c968a3e53e4b52e2030fbda79f2b47fd29e51"
+      "date": "2026-12-23T22:49:12Z",
+      "message": "Merge pull request #5661 from storytold/feat/system-number-format",
+      "sha": "75bd528a468fd42a1ad2855fd82a1d691c35bcec"
     },
     "branch:tzhazuma/homebrew-py->Homebrew/brew:main": {
-      "date": "2026-12-23T17:03:25Z",
-      "message": "Merge pull request #25084 from Homebrew/fetch-skip-unsupported-os",
-      "sha": "89e6b9c94b66852cf04a6def5c33bb2b06b7191b"
+      "date": "2026-12-23T22:34:27Z",
+      "message": "Merge pull request #25132 from Homebrew/canonical-ghsa-ids",
+      "sha": "445fba243acebf478ee607a75b47df45e8a0b1f1"
     },
     "branch:tzhazuma/homebrew-py->Homebrew/homebrew-core:main": {
-      "date": "2026-12-23T17:21:57Z",
-      "message": "Merge pull request #334457 from Homebrew/bump-mox-0.0.18",
-      "sha": "66c1f272c3a8cca4b9a7e14634cdf15fb29295a0"
+      "date": "2026-12-24T01:00:48Z",
+      "message": "Merge pull request #334517 from Homebrew/bump-nfdump-1.8.1",
+      "sha": "75c8a4ee760bfe093916c39eed1950c728552741"
     },
     "branch:tzhazuma/logisim-evolution-mobile->logisim-evolution/logisim-evolution:main": {
       "date": "2026-12-22T10:19:12Z",
@@ -56,19 +56,19 @@
       "sha": "a0e318ca225056d345635c148336549a88b08f7d"
     },
     "branch:tzhazuma/notecraft-android->AlienTechSoftware/notecraft:main": {
-      "date": "2026-12-23T17:29:05Z",
-      "message": "Skip desktop cloud-folder discovery in the browser (#1071)",
-      "sha": "ece40a3af67ec128870f2c915920a81647eed659"
+      "date": "2026-12-23T22:30:07Z",
+      "message": "ci: keep more of the instrumented build between runs (#1211)",
+      "sha": "b5e0539977bb35683bf5099efe416c4ef643c1ef"
     },
     "branch:tzhazuma/octave-android->gnu-octave/octave:default": {
-      "date": "2026-12-22T08:19:22Z",
-      "message": "chol.cc: Relax tolerance on BIST test from 11*eps to 12*eps.",
-      "sha": "a03fc5bba122af902e935b32e8191e514df2b469"
+      "date": "2026-12-23T17:42:19Z",
+      "message": "Preserve callback errors and identify the solver that invoked them.",
+      "sha": "abf197c3d81824ffee70e68157e5959dfa477ef2"
     },
     "branch:tzhazuma/termux-relocated-fixes->termux/termux-packages:master": {
-      "date": "2026-12-23T12:36:33Z",
-      "message": "bump(main/zellij): 0.46.2",
-      "sha": "f652a35a54e709e2e24e7685f36ef17dc66cdab7"
+      "date": "2026-12-24T01:06:26Z",
+      "message": "bump(x11/xfce4-wavelan-plugin): 0.7.1",
+      "sha": "15cf97080401d4316b74bd2f0c8417d04a707f86"
     },
     "branch:tzhazuma/termux-relocated-fixes->termux/termux-tools:master": {
       "date": "2026-12-22T04:23:46Z",
@@ -81,13 +81,13 @@
       "sha": "751866207549b7ba49ae5a9145fb56ae07bf2ea7"
     },
     "cargo:tzhazuma/artcraft-android->storytold/craft-launcher": {
-      "version": "0.21.1"
+      "version": "0.21.2"
     },
     "cargo:tzhazuma/artcraft-mobile-port->storytold/craft-launcher": {
       "version": "0.21.1"
     },
     "cargo:tzhazuma/craft-launcher-android->storytold/craft-launcher": {
-      "version": "0.21.1"
+      "version": "0.21.2"
     },
     "cargo:tzhazuma/gridcraft-android->storytold/gridcraft": {
       "version": "0.20.0"
@@ -97,19 +97,19 @@
     },
     "catalog:anicraft": {
       "cargo_version": "0.4.0",
-      "head_sha": "f6737c57e8c634930978ac9beac43f07da872c40",
+      "head_sha": "b7c4984d8405c4acc3a69d625372a918288a9334",
       "release_tag": "v0.3.0",
       "repo": "storytold/anicraft"
     },
     "catalog:boxcraft": {
       "cargo_version": "0.1.0",
-      "head_sha": "03a38577b2ec21d5235e05bb39ede34cb3ec520d",
+      "head_sha": "73d8926778ba692beeea46a190ed3d6b2f82ba6e",
       "release_tag": null,
       "repo": "storytold/boxcraft"
     },
     "catalog:cadcraft": {
       "cargo_version": "0.22.1",
-      "head_sha": "2229ba5ee382ab6272a5201cf7606b2ec89dd27a",
+      "head_sha": "3f4eefcbc55db3fb3e96a109894d059560d98869",
       "release_tag": "v0.22.1",
       "repo": "storytold/cadcraft"
     },
@@ -121,73 +121,73 @@
     },
     "catalog:deckcraft": {
       "cargo_version": "0.20.0",
-      "head_sha": "e26adcac8c633d4c84476c1c86a93edc62b5c6d6",
+      "head_sha": "d188f9f875820488b7f6bf67b1f32e23b11fd184",
       "release_tag": "v0.20.0",
       "repo": "storytold/deckcraft"
     },
     "catalog:designcraft": {
       "cargo_version": "0.23.0",
-      "head_sha": "1ec9deea5bbeeb04470474ba3b4c3481cbc1a227",
+      "head_sha": "d0e508ba117a85bc37c4b80c262e79424e8d7342",
       "release_tag": "v0.23.0",
       "repo": "storytold/designcraft"
     },
     "catalog:effectcraft": {
       "cargo_version": "0.27.1",
-      "head_sha": "7eb175e42568f992d554cd653ff44abd2029309a",
+      "head_sha": "dfa38e9280a9ca421931f1f651d6f3b1c2763ef2",
       "release_tag": "v0.27.0",
       "repo": "storytold/effectcraft"
     },
     "catalog:figcraft": {
       "cargo_version": "0.21.0",
-      "head_sha": "8a5c462f8bdc80a5356182d29219079750101aa1",
+      "head_sha": "ae29d1c355dc6ab5505130ea633d5b1e25fd05b2",
       "release_tag": "v0.21.0",
       "repo": "storytold/figcraft"
     },
     "catalog:filmcraft": {
       "cargo_version": "0.21.1",
-      "head_sha": "323d3456cd12bc3e4134421c413b636dd5064d9b",
+      "head_sha": "5a1dcee991cd920338c7fa9eb81d4581a9d2da61",
       "release_tag": "v0.21.1",
       "repo": "storytold/filmcraft"
     },
     "catalog:gridcraft": {
       "cargo_version": "0.20.0",
-      "head_sha": "c69c968a3e53e4b52e2030fbda79f2b47fd29e51",
+      "head_sha": "75bd528a468fd42a1ad2855fd82a1d691c35bcec",
       "release_tag": "v0.20.0",
       "repo": "storytold/gridcraft"
     },
     "catalog:lightcraft": {
       "cargo_version": "0.23.0",
-      "head_sha": "8d5350ce9f0f3ab3754b371255d08bff02e5d590",
+      "head_sha": "21fdd12ec0e6f24327642291208d53551b99c907",
       "release_tag": "v0.23.0",
       "repo": "storytold/lightcraft"
     },
     "catalog:loopcraft": {
       "cargo_version": "0.1.1",
-      "head_sha": "e456d56931fcd4a1f4af742370f46c0fc076e8d1",
+      "head_sha": "f1c517b706402948e1885e25009b2e481dbfd826",
       "release_tag": null,
       "repo": "storytold/loopcraft"
     },
     "catalog:mailcraft": {
       "cargo_version": "0.19.0",
-      "head_sha": "0b98b38681e39339748fecaca64d0ba6a1ea9010",
-      "release_tag": "v0.18.0",
+      "head_sha": "016c539e9122073b530c406a2e8e8cd42618d310",
+      "release_tag": "v0.19.0",
       "repo": "UCSLabs/mailcraft"
     },
     "catalog:materialcraft": {
       "cargo_version": "0.5.1",
-      "head_sha": "0211cb806cdbb03fa717612d946b310410b4c921",
+      "head_sha": "0fdb194ed159209a980e29fe563b34874ba871f3",
       "release_tag": "v0.5.0",
       "repo": "storytold/materialcraft"
     },
     "catalog:notecraft": {
       "cargo_version": "0.0.42",
-      "head_sha": "ece40a3af67ec128870f2c915920a81647eed659",
+      "head_sha": "b5e0539977bb35683bf5099efe416c4ef643c1ef",
       "release_tag": "v0.0.42",
       "repo": "AlienTechSoftware/notecraft"
     },
     "catalog:pdfcraft": {
       "cargo_version": "0.23.1",
-      "head_sha": "edc23bddb63278209e5fb21221f5fc3ceaa9e024",
+      "head_sha": "fa0281a6c822e6812ece3543b5f94d8aca3e0c2d",
       "release_tag": "v0.23.2",
       "repo": "storytold/pdfcraft"
     },
@@ -199,20 +199,20 @@
     },
     "catalog:solidcraft": {
       "cargo_version": "0.70.0",
-      "head_sha": "47aabcd0f91acab256d2f172672990c8b3ac6588",
+      "head_sha": "8eca8e5179b5df12ca96a9c4c39d553f253d2b3b",
       "release_tag": "v0.70.0",
       "repo": "tangency-labs/solidcraft"
     },
     "catalog:soundcraft": {
       "cargo_version": "0.21.0",
-      "head_sha": "7d02a85651d15ea1ef74fef1c48ed40b61d98d63",
+      "head_sha": "eea91ad50924fb8076f096a63190b0a92d6ce3ea",
       "release_tag": "v0.21.0",
       "repo": "storytold/soundcraft"
     },
     "catalog:stencilcraft": {
-      "cargo_version": "0.1.0",
-      "head_sha": "a211239a4af6b25a1d7ed3b62441b1802e9e5c7c",
-      "release_tag": "v0.1.0",
+      "cargo_version": "0.1.1",
+      "head_sha": "11e40181ab2faeaa18e273d09d1e03c352664a2e",
+      "release_tag": "v0.1.1",
       "repo": "storytold/stencilcraft"
     },
     "catalog:texturecraft": {
@@ -223,14 +223,14 @@
     },
     "catalog:vectorcraft": {
       "cargo_version": "0.25.3",
-      "head_sha": "a2a3d4c59d833a6936a9f4698fffbc7e6c546997",
+      "head_sha": "9394610f289141dc104a5cd9c7144ddd59c8011f",
       "release_tag": "v0.27.0",
       "repo": "storytold/vectorcraft"
     },
     "catalog:wordcraft": {
       "cargo_version": "0.22.0",
-      "head_sha": "ced7afaff157ba4f6e516fec3a3fc3f765fac771",
-      "release_tag": "v0.21.0",
+      "head_sha": "500d00048df5347924bb2d1c4c3221568e957bfc",
+      "release_tag": "v0.22.0",
       "repo": "storytold/wordcraft"
     },
     "pindelta:tzhazuma/logisim-evolution-mobile->logisim-evolution/logisim-evolution": {
@@ -240,16 +240,16 @@
       "status": "ahead"
     },
     "release:tzhazuma/artcraft-android->storytold/craft-launcher": {
-      "published_at": "2026-12-22T19:50:13Z",
-      "tag": "v0.21.1"
+      "published_at": "2026-12-23T23:12:31Z",
+      "tag": "v0.21.2"
     },
     "release:tzhazuma/artcraft-mobile-port->storytold/craft-launcher": {
-      "published_at": "2026-12-22T19:50:13Z",
-      "tag": "v0.21.1"
+      "published_at": "2026-12-23T23:12:31Z",
+      "tag": "v0.21.2"
     },
     "release:tzhazuma/craft-launcher-android->storytold/craft-launcher": {
-      "published_at": "2026-12-22T19:50:13Z",
-      "tag": "v0.21.1"
+      "published_at": "2026-12-23T23:12:31Z",
+      "tag": "v0.21.2"
     },
     "release:tzhazuma/freecad-android->FreeCAD/FreeCAD": {
       "published_at": "2026-12-03T15:07:52Z",
