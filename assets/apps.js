@@ -90,7 +90,7 @@ window.APPS = [
     id: "gridcraft", name: "GridCraft", cat: "art", tag: "表格",
     desc: "电子表格：公式引擎、单元格格式、图表与 CSV 互导。原生 arm64 Android 移植，已对齐上游 v0.20.0 并在 Linux CI 交叉编译验证（首页链接指向独立移植仓库的最新构建）。",
     size: "55 MB", version: "0.20.0",
-    release: "https://github.com/tzhazuma/artcraft-android/releases/tag/v2026.12.22"
+    release: "https://github.com/tzhazuma/gridcraft-android/releases/tag/v0.20.0"
   },
   {
     id: "soundcraft", name: "SoundCraft", cat: "art", tag: "音频",
@@ -131,7 +131,7 @@ window.APPS = [
   {
     id: "logisim", name: "Logisim Evolution", cat: "dev", tag: "数字电路",
     desc: "Logisim Evolution 原生移动端移植：触控电路编辑、四态信号仿真、.circ 工程读写与系统文件选择器。本链接为 Linux 工具链重编译构建（源码版本 1.0.0），行为参考基线见仓库文档。",
-    size: "3.8 MB", version: "1.0.0",
+    size: "3.9 MB", version: "1.0.0",
     release: "https://github.com/tzhazuma/logisim-evolution-mobile/releases/tag/v1.0.0-r2"
   },
   {
