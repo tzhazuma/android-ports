@@ -3,9 +3,9 @@
 window.APPS = [
   {
     id: "freecad", name: "FreeCAD", cat: "pro", tag: "CAD",
-    desc: "参数化 3D 建模，完整 Qt 界面：草图、Part、Mesh、Draft 等工作台，Python 控制台可用。",
-    size: "406 MB", version: "0.2.0",
-    release: "https://github.com/tzhazuma/freecad-android/releases/tag/android-v1"
+    desc: "参数化 3D 建模，Qt 6.8 图形界面：草图、Part、Mesh、Draft 等工作台与 Python 控制台。上游 26.3 在 GitHub Actions 交叉编译，minSdk 31，未做真机运行测试。",
+    size: "480 MB", version: "26.3",
+    release: "https://github.com/tzhazuma/freecad-android/releases/tag/v26.3-android"
   },
   {
     id: "blender", name: "Blender", cat: "pro", tag: "3D",
