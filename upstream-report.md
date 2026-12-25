@@ -1,47 +1,15 @@
 # 上游跟踪报告
 
-- 检查时间（UTC）：`2026-12-25T01:29:18.007640+00:00`
+- 检查时间（UTC）：`2026-12-25T01:37:43.864983+00:00`
 - 状态模式：与上次已提交状态对比
-- 本次检测到的上游增量变化数：**35**
+- 本次检测到的上游增量变化数：**3**
 - 当前未移植新候选数（ArtCraft 在线目录内无 Android 覆盖目录的应用）：**7**
 
 ## 1. 本次增量变化
 
-- `branch:tzhazuma/artcraft-android->storytold/craft-launcher:main` 分支 HEAD 移动：`ad0fd3af2c` → `8a049801e3`（2026-12-24 → 2026-12-24）Clear Rust 1.101 Clippy warnings in download progress (#2230)
-- `branch:tzhazuma/artcraft-mobile-port->storytold/craft-launcher:main` 分支 HEAD 移动：`ad0fd3af2c` → `8a049801e3`（2026-12-24 → 2026-12-24）Clear Rust 1.101 Clippy warnings in download progress (#2230)
-- `branch:tzhazuma/blender-android->blender/blender:main` 分支 HEAD 移动：`fd54482548` → `5087d6fa7c`（2026-12-23 → 2026-12-24）Fix #168535: Cloth brush crash on meshes with hidden geometry
-- `branch:tzhazuma/craft-launcher-android->storytold/craft-launcher:main` 分支 HEAD 移动：`ad0fd3af2c` → `8a049801e3`（2026-12-24 → 2026-12-24）Clear Rust 1.101 Clippy warnings in download progress (#2230)
-- `branch:tzhazuma/freecad-android->FreeCAD/FreeCAD:main` 分支 HEAD 移动：`a98869b38b` → `f1fb305943`（2026-12-24 → 2026-12-24）Part: Setters for the Toroid's MajorRadius and MinorRadius
-- `branch:tzhazuma/gridcraft-android->storytold/gridcraft:main` 分支 HEAD 移动：`75bd528a46` → `88c5a8e30b`（2026-12-23 → 2026-12-24）Merge pull request #5971 from dotCooCoo/fix/clippy-1-101
-- `branch:tzhazuma/homebrew-py->Homebrew/brew:main` 分支 HEAD 移动：`3879f06e36` → `33bbbc4def`（2026-12-24 → 2026-12-24）Merge pull request #25149 from Homebrew/cask-audit-release-cooldown
-- `branch:tzhazuma/homebrew-py->Homebrew/homebrew-core:main` 分支 HEAD 移动：`7033dcf48d` → `86573f75e6`（2026-12-24 → 2026-12-25）Merge pull request #334796 from Homebrew/bump-inotify-tools-4.26.312
-- `branch:tzhazuma/logisim-evolution-mobile->logisim-evolution/logisim-evolution:main` 分支 HEAD 移动：`a0e318ca22` → `fc54c7eab2`（2026-12-22 → 2026-12-24）Merge pull request #3312 from AurkoDatta/work
-- `branch:tzhazuma/notecraft-android->AlienTechSoftware/notecraft:main` 分支 HEAD 移动：`16d0a5afab` → `1cc3d41f51`（2026-12-24 → 2026-12-25）fix(ui): forget copied blocks when a section is sealed (#1203)
-- `branch:tzhazuma/octave-android->gnu-octave/octave:default` 分支 HEAD 移动：`abf197c3d8` → `f4e69f82c9`（2026-12-23 → 2026-12-24）diff: return empty matrix when order exceeds number of elements on working dimension (bug #68994).
-- `branch:tzhazuma/termux-relocated-fixes->termux/termux-packages:master` 分支 HEAD 移动：`737ee7771f` → `dc9a4465bc`（2026-12-24 → 2026-12-25）bump(main/lux-cli): 0.55.11
-- • `catalog:anicraft`：HEAD `b7c4984d` → `863aabce`
-- • `catalog:boxcraft`：HEAD `338d35fa` → `c5ad3bcd`
-- • `catalog:cadcraft`：HEAD `d852942a` → `a585e52b`
-- • `catalog:craft-anything`：HEAD `86d35637` → `ab960af7`
-- • `catalog:deckcraft`：HEAD `d188f9f8` → `9b308ec5`
-- • `catalog:designcraft`：HEAD `ccbf05b3` → `2031c067`
-- • `catalog:effectcraft`：HEAD `dfa38e92` → `2a24a6de`
-- • `catalog:figcraft`：HEAD `ee4ddeba` → `d638eafe`
-- • `catalog:filmcraft`：HEAD `5a1dcee9` → `f34bf135`
-- • `catalog:gridcraft`：HEAD `75bd528a` → `88c5a8e3`
-- 🚀 `catalog:lightcraft`：Release `v0.23.0` → `v0.24.0`，Cargo `0.23.0` → `0.24.0`，HEAD `f3535bc9` → `19083c4f`
-- • `catalog:loopcraft`：HEAD `4202992a` → `86e5e93b`
-- • `catalog:mailcraft`：HEAD `36c4c39d` → `2eb844ea`
-- • `catalog:materialcraft`：HEAD `0fdb194e` → `90845e4b`
-- • `catalog:notecraft`：HEAD `16d0a5af` → `1cc3d41f`
-- • `catalog:pdfcraft`：HEAD `63e48483` → `e8577e80`
-- • `catalog:photocraft`：HEAD `f1707fe6` → `8514f6e4`
-- 🚀 `catalog:solidcraft`：Release `v0.71.0` → `v0.72.0`，HEAD `8c3700b0` → `30a4195a`
-- • `catalog:soundcraft`：HEAD `897f8213` → `8cc8c3dd`
-- • `catalog:texturecraft`：HEAD `a05b5548` → `b7ce09a0`
-- • `catalog:vectorcraft`：HEAD `fa9d1911` → `3fd3eb4b`
-- • `catalog:wordcraft`：HEAD `cc361f18` → `2ae361dd`
-- `pindelta:tzhazuma/logisim-evolution-mobile->logisim-evolution/logisim-evolution` 变化
+- • `catalog:boxcraft`：HEAD `c5ad3bcd` → `ddd27cae`
+- • `catalog:solidcraft`：HEAD `30a4195a` → `6081c1c1`
+- • `catalog:vectorcraft`：HEAD `3fd3eb4b` → `d25a0200`
 
 ## 2. 各移植仓库对应的上游状态
 
@@ -109,22 +77,22 @@
 
 | Fork | 上游 | ahead | behind | 状态 | 自动同步结果 |
 |---|---|---|---|---|---|
-| `tzhazuma/FreeCAD` | `FreeCAD/FreeCAD` | 0 | 9 | 落后 | — |
-| `tzhazuma/brew` | `Homebrew/brew` | 2 | 76 | 分叉 | — |
-| `tzhazuma/cadcraft` | `storytold/cadcraft` | 0 | 503 | 落后 | — |
-| `tzhazuma/craft-launcher` | `storytold/craft-launcher` | 0 | 2 | 落后 | — |
-| `tzhazuma/deckcraft` | `storytold/deckcraft` | 0 | 62 | 落后 | — |
+| `tzhazuma/FreeCAD` | `FreeCAD/FreeCAD` | 0 | 0 | ✅ 已同步 | — |
+| `tzhazuma/brew` | `Homebrew/brew` | 7 | 0 | ✅ 已同步 | — |
+| `tzhazuma/cadcraft` | `storytold/cadcraft` | 0 | 0 | ✅ 已同步 | — |
+| `tzhazuma/craft-launcher` | `storytold/craft-launcher` | 0 | 0 | ✅ 已同步 | — |
+| `tzhazuma/deckcraft` | `storytold/deckcraft` | 0 | 0 | ✅ 已同步 | — |
 | `tzhazuma/deepseek-harness` | `deepseek-ai/deepseek-harness` | 0 | 0 | ✅ 已同步 | — |
-| `tzhazuma/designcraft` | `storytold/designcraft` | 0 | 36 | 落后 | — |
-| `tzhazuma/effectcraft` | `storytold/effectcraft` | 0 | 1 | 落后 | — |
-| `tzhazuma/figcraft` | `storytold/figcraft` | 0 | 178 | 落后 | — |
-| `tzhazuma/filmcraft` | `storytold/filmcraft` | 0 | 2 | 落后 | — |
-| `tzhazuma/gridcraft` | `storytold/gridcraft` | 0 | 22 | 落后 | — |
-| `tzhazuma/lightcraft` | `storytold/lightcraft` | 0 | 427 | 落后 | — |
-| `tzhazuma/pdfcraft` | `storytold/pdfcraft` | 0 | 22 | 落后 | — |
-| `tzhazuma/photocraft` | `storytold/photocraft` | 0 | 445 | 落后 | — |
-| `tzhazuma/soundcraft` | `storytold/soundcraft` | 0 | 970 | 落后 | — |
-| `tzhazuma/termux-packages` | `termux/termux-packages` | 0 | 36 | 落后 | — |
+| `tzhazuma/designcraft` | `storytold/designcraft` | 0 | 0 | ✅ 已同步 | — |
+| `tzhazuma/effectcraft` | `storytold/effectcraft` | 0 | 0 | ✅ 已同步 | — |
+| `tzhazuma/figcraft` | `storytold/figcraft` | 0 | 0 | ✅ 已同步 | — |
+| `tzhazuma/filmcraft` | `storytold/filmcraft` | 0 | 0 | ✅ 已同步 | — |
+| `tzhazuma/gridcraft` | `storytold/gridcraft` | 0 | 0 | ✅ 已同步 | — |
+| `tzhazuma/lightcraft` | `storytold/lightcraft` | 0 | 0 | ✅ 已同步 | — |
+| `tzhazuma/pdfcraft` | `storytold/pdfcraft` | 0 | 0 | ✅ 已同步 | — |
+| `tzhazuma/photocraft` | `storytold/photocraft` | 0 | 0 | ✅ 已同步 | — |
+| `tzhazuma/soundcraft` | `storytold/soundcraft` | 0 | 0 | ✅ 已同步 | — |
+| `tzhazuma/termux-packages` | `termux/termux-packages` | 0 | 0 | ✅ 已同步 | — |
 | `tzhazuma/termux-tools` | `termux/termux-tools` | 0 | 0 | ✅ 已同步 | — |
-| `tzhazuma/vectorcraft` | `storytold/vectorcraft` | 0 | 2063 | 落后 | — |
-| `tzhazuma/wordcraft` | `storytold/wordcraft` | 0 | 51 | 落后 | — |
+| `tzhazuma/vectorcraft` | `storytold/vectorcraft` | 0 | 2 | 落后 | — |
+| `tzhazuma/wordcraft` | `storytold/wordcraft` | 0 | 0 | ✅ 已同步 | — |

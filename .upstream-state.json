@@ -103,7 +103,7 @@
     },
     "catalog:boxcraft": {
       "cargo_version": "0.1.0",
-      "head_sha": "c5ad3bcd49b620706f498a354e641e91bd47ab4b",
+      "head_sha": "ddd27caeefee8bf91026d36b82a09c506562dffb",
       "release_tag": null,
       "repo": "storytold/boxcraft"
     },
@@ -199,7 +199,7 @@
     },
     "catalog:solidcraft": {
       "cargo_version": "0.71.0",
-      "head_sha": "30a4195a04ef2e4a496859cdd1f233d04ea07601",
+      "head_sha": "6081c1c1a1d383c486616b22c2c3ea8855502824",
       "release_tag": "v0.72.0",
       "repo": "tangency-labs/solidcraft"
     },
@@ -223,7 +223,7 @@
     },
     "catalog:vectorcraft": {
       "cargo_version": "0.25.3",
-      "head_sha": "3fd3eb4b4e591616e5c94e84ec51ea99dc097f79",
+      "head_sha": "d25a0200d772e31a3a68c4b1c513c69783f3896c",
       "release_tag": "v0.27.0",
       "repo": "storytold/vectorcraft"
     },
