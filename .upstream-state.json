@@ -46,9 +46,9 @@
       "sha": "16c9ade603db289f244f0a8bd970f05e9ac93b13"
     },
     "branch:tzhazuma/homebrew-py->Homebrew/homebrew-core:main": {
-      "date": "2026-12-25T08:17:53Z",
-      "message": "Merge pull request #334829 from Homebrew/spice-server-url",
-      "sha": "0edac2d4618419e28b79d2c6200037dbd3424a33"
+      "date": "2026-12-25T09:25:10Z",
+      "message": "Merge pull request #334842 from Homebrew/dependabot/github_actions/github-actions-db941f51ae",
+      "sha": "e1cb15fa13437900c4d0cab594d01bace311da88"
     },
     "branch:tzhazuma/logisim-evolution-mobile->logisim-evolution/logisim-evolution:main": {
       "date": "2026-12-24T11:05:11Z",
@@ -56,9 +56,9 @@
       "sha": "fc54c7eab2394b1dfb69332cf73a2e49ce940d98"
     },
     "branch:tzhazuma/notecraft-android->AlienTechSoftware/notecraft:main": {
-      "date": "2026-12-25T08:07:47Z",
-      "message": "test(ui): use local origin for host path fixtures (#1253)",
-      "sha": "342bc8233bdb942e961f38bfe404190bacbe9676"
+      "date": "2026-12-25T09:19:24Z",
+      "message": "Merge pull request #1218 from AlienTechSoftware/nightly/release-v0.0.43",
+      "sha": "5802e62f096ee2810f118398e0295571b0e58293"
     },
     "branch:tzhazuma/octave-android->gnu-octave/octave:default": {
       "date": "2026-12-24T17:41:52Z",
@@ -93,7 +93,7 @@
       "version": "0.20.0"
     },
     "cargo:tzhazuma/notecraft-android->AlienTechSoftware/notecraft": {
-      "version": "0.0.42"
+      "version": "0.0.43"
     },
     "catalog:anicraft": {
       "cargo_version": "0.4.0",
@@ -103,13 +103,13 @@
     },
     "catalog:boxcraft": {
       "cargo_version": "0.1.0",
-      "head_sha": "27c5aa3e9da1b76ca83ef9054399b5b0ecd1c64b",
+      "head_sha": "e3b3b4ea244fb0338140694f2b85c45b8de066d6",
       "release_tag": null,
       "repo": "storytold/boxcraft"
     },
     "catalog:cadcraft": {
       "cargo_version": "0.22.1",
-      "head_sha": "e07df72c1ad56c2ce9568ef6279057eab96ae811",
+      "head_sha": "2d4091e74523d76d5d1036c29814bd418b5567ca",
       "release_tag": "v0.22.1",
       "repo": "storytold/cadcraft"
     },
@@ -122,7 +122,7 @@
     "catalog:deckcraft": {
       "cargo_version": "0.20.0",
       "head_sha": "9b308ec5f201bfa2d85e30d0949ba2974bf42872",
-      "release_tag": "v0.20.0",
+      "release_tag": null,
       "repo": "storytold/deckcraft"
     },
     "catalog:designcraft": {
@@ -157,7 +157,7 @@
     },
     "catalog:lightcraft": {
       "cargo_version": "0.24.0",
-      "head_sha": "e4fd96f3c03506dbf14b339a84e91239ee21721c",
+      "head_sha": "75eb6237c3c9d1afd9d4dbcaa79e35793bb93793",
       "release_tag": "v0.24.0",
       "repo": "storytold/lightcraft"
     },
@@ -180,8 +180,8 @@
       "repo": "storytold/materialcraft"
     },
     "catalog:notecraft": {
-      "cargo_version": "0.0.42",
-      "head_sha": "342bc8233bdb942e961f38bfe404190bacbe9676",
+      "cargo_version": "0.0.43",
+      "head_sha": "5802e62f096ee2810f118398e0295571b0e58293",
       "release_tag": "v0.0.42",
       "repo": "AlienTechSoftware/notecraft"
     },
@@ -199,13 +199,13 @@
     },
     "catalog:solidcraft": {
       "cargo_version": "0.72.0",
-      "head_sha": "df6894798aad8f8103d59003e66338e96226cc3f",
+      "head_sha": "29ae86b18667a5f98a8755bbede63d13022e24de",
       "release_tag": "v0.72.0",
       "repo": "tangency-labs/solidcraft"
     },
     "catalog:soundcraft": {
       "cargo_version": "0.21.0",
-      "head_sha": "82866f22d88be10db9c5381fbbad9c5de28447dd",
+      "head_sha": "17b20161788baf205e6645178de14f6f46031c50",
       "release_tag": "v0.21.0",
       "repo": "storytold/soundcraft"
     },
@@ -223,14 +223,14 @@
     },
     "catalog:vectorcraft": {
       "cargo_version": "0.25.3",
-      "head_sha": "82c311bfa99e3005d8728b9a3a11b848905f125d",
+      "head_sha": "0b96571fb2b7390d4264e6c6330093dd4395269a",
       "release_tag": "v0.27.0",
       "repo": "storytold/vectorcraft"
     },
     "catalog:wordcraft": {
-      "cargo_version": "0.22.0",
-      "head_sha": "2ae361dd84300d75fabb785a965349631579abd2",
-      "release_tag": "v0.22.0",
+      "cargo_version": null,
+      "head_sha": null,
+      "release_tag": null,
       "repo": "storytold/wordcraft"
     },
     "pindelta:tzhazuma/logisim-evolution-mobile->logisim-evolution/logisim-evolution": {
