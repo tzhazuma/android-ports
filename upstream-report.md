@@ -1,47 +1,29 @@
 # 上游跟踪报告
 
-- 检查时间（UTC）：`2026-12-26T05:40:33.094313+00:00`
+- 检查时间（UTC）：`2026-12-26T08:40:15.434574+00:00`
 - 状态模式：与上次已提交状态对比
-- 本次检测到的上游增量变化数：**35**
+- 本次检测到的上游增量变化数：**17**
 - 当前未移植新候选数（ArtCraft 在线目录内无 Android 覆盖目录的应用）：**0**
 
 ## 1. 本次增量变化
 
-- `branch:tzhazuma/artcraft-android->storytold/craft-launcher:main` 分支 HEAD 移动：`8a049801e3` → `1bd3896b6b`（2026-12-24 → 2026-12-25）test(native): give the Nightly startup check a canonical temporary root on macOS (#2272)
-- `branch:tzhazuma/artcraft-mobile-port->storytold/craft-launcher:main` 分支 HEAD 移动：`8a049801e3` → `1bd3896b6b`（2026-12-24 → 2026-12-25）test(native): give the Nightly startup check a canonical temporary root on macOS (#2272)
-- `branch:tzhazuma/blender-android->blender/blender:main` 分支 HEAD 移动：`5087d6fa7c` → `322b32c635`（2026-12-24 → 2026-12-25）LineArt: more performance optimizations
-- `branch:tzhazuma/craft-launcher-android->storytold/craft-launcher:main` 分支 HEAD 移动：`8a049801e3` → `1bd3896b6b`（2026-12-24 → 2026-12-25）test(native): give the Nightly startup check a canonical temporary root on macOS (#2272)
-- `branch:tzhazuma/freecad-android->FreeCAD/FreeCAD:main` 分支 HEAD 移动：`f1fb305943` → `4dc6c1ac6f`（2026-12-24 → 2026-12-26）Introduces CMAKE_BUILD_TYPE=Coverage
-- `branch:tzhazuma/gridcraft-android->storytold/gridcraft:main` 分支 HEAD 移动：`88c5a8e30b` → `0cc3e46bb7`（2026-12-24 → 2026-12-26）Merge pull request #3418
-- `branch:tzhazuma/homebrew-py->Homebrew/brew:main` 分支 HEAD 移动：`16c9ade603` → `7b69e9a0f4`（2026-12-25 → 2026-12-25）Merge pull request #25167 from Homebrew/bottle-staging-paths
-- `branch:tzhazuma/homebrew-py->Homebrew/homebrew-core:main` 分支 HEAD 移动：`e1cb15fa13` → `cd48aced25`（2026-12-25 → 2026-12-26）Merge pull request #334946 from Homebrew/openjph-patch-url
-- `branch:tzhazuma/logisim-evolution-mobile->logisim-evolution/logisim-evolution:main` 分支 HEAD 移动：`fc54c7eab2` → `df5c496a6f`（2026-12-24 → 2026-12-25）Merge pull request #3314 from Miaoutch/fix/hex-bytes-addressed-invalid-digit-crash
-- `branch:tzhazuma/notecraft-android->AlienTechSoftware/notecraft:main` 分支 HEAD 移动：`5802e62f09` → `3482cedf86`（2026-12-25 → 2026-12-26）fix(control): answer requests while the window is not drawn (#1226)
-- `branch:tzhazuma/termux-relocated-fixes->termux/termux-packages:master` 分支 HEAD 移动：`4ec0a26fb8` → `83e69ae5a7`（2026-12-25 → 2026-12-26）bump(main/oh-my-posh): 33.5.1
-- • `catalog:anicraft`：HEAD `e183faf6` → `714c782c`
-- • `catalog:boxcraft`：HEAD `e3b3b4ea` → `05384a8c`
-- • `catalog:cadcraft`：HEAD `2d4091e7` → `e98095b2`
-- 🚀 `catalog:deckcraft`：Release `None` → `v0.20.0`，HEAD `9b308ec5` → `8569e20b`
-- • `catalog:designcraft`：HEAD `aa3b8c14` → `46eaf9aa`
-- • `catalog:effectcraft`：HEAD `d510c42a` → `4d57c38a`
-- • `catalog:figcraft`：HEAD `d638eafe` → `c728e39d`
-- • `catalog:filmcraft`：HEAD `f34bf135` → `4ef95a73`
-- • `catalog:gridcraft`：HEAD `88c5a8e3` → `0cc3e46b`
-- • `catalog:lightcraft`：HEAD `75eb6237` → `47d9fef1`
-- 🚀 `catalog:mailcraft`：Cargo `0.19.0` → `0.20.0-rc.1`，HEAD `baba353c` → `95d1ea54`
-- 🚀 `catalog:notecraft`：Release `v0.0.42` → `v0.0.43`，HEAD `5802e62f` → `3482cedf`
-- • `catalog:pdfcraft`：HEAD `5843caa8` → `95d00041`
-- • `catalog:photocraft`：HEAD `25d9a58c` → `3f0f2be1`
-- 🚀 `catalog:solidcraft`：Release `v0.72.0` → `v0.73.0`，Cargo `0.72.0` → `0.73.0`，HEAD `29ae86b1` → `5775106f`
-- • `catalog:soundcraft`：HEAD `17b20161` → `e5b26ca9`
-- • `catalog:stencilcraft`：HEAD `14c19f6f` → `2df1377b`
-- • `catalog:vectorcraft`：HEAD `0b96571f` → `cf5ce664`
-- 🚀 `catalog:wordcraft`：Release `None` → `v0.22.0`，Cargo `None` → `0.22.0`，HEAD `None` → `698d70a6`
-- `pindelta:tzhazuma/logisim-evolution-mobile->logisim-evolution/logisim-evolution` 变化
-- 🚀 `release:tzhazuma/artcraft-android->storytold/craft-launcher` 上游 Release：`v0.21.2` → `v0.21.3`（2026-12-25）
-- 🚀 `release:tzhazuma/artcraft-mobile-port->storytold/craft-launcher` 上游 Release：`v0.21.2` → `v0.21.3`（2026-12-25）
-- 🚀 `release:tzhazuma/craft-launcher-android->storytold/craft-launcher` 上游 Release：`v0.21.2` → `v0.21.3`（2026-12-25）
-- 🚀 `release:tzhazuma/notecraft-android->AlienTechSoftware/notecraft` 上游 Release：`v0.0.42` → `v0.0.43`（2026-12-25）
+- `branch:tzhazuma/dsh-android->deepseek-ai/deepseek-harness:master` 分支 HEAD 移动：`e018ed8b99` → `22f5e5ba5f`（2026-12-23 → 2026-12-26）perf(ui-session-panel): stop docking selectors from searching the whole transcript  (#11198)
+- `branch:tzhazuma/freecad-android->FreeCAD/FreeCAD:main` 分支 HEAD 移动：`4dc6c1ac6f` → `baf5903fc0`（2026-12-26 → 2026-12-26）Add a regression test to check the ellipse center position during SVG import (#35071)
+- `branch:tzhazuma/gridcraft-android->storytold/gridcraft:main` 分支 HEAD 移动：`0cc3e46bb7` → `e21e9d49cb`（2026-12-26 → 2026-12-26）Parts 1 and 2 were already in this head, so I changed code for part 3 an
+- `branch:tzhazuma/notecraft-android->AlienTechSoftware/notecraft:main` 分支 HEAD 移动：`3482cedf86` → `bfc91e77fb`（2026-12-26 → 2026-12-26）fix(control): report the window size in ui.inspect again (#1265)
+- `branch:tzhazuma/termux-relocated-fixes->termux/termux-packages:master` 分支 HEAD 移动：`83e69ae5a7` → `c67d81fbf8`（2026-12-26 → 2026-12-26）bump(main/youtubedr): 2.11.1
+- • `catalog:deckcraft`：HEAD `8569e20b` → `79d2ea4f`
+- • `catalog:designcraft`：HEAD `46eaf9aa` → `b9af604b`
+- • `catalog:gridcraft`：HEAD `0cc3e46b` → `e21e9d49`
+- • `catalog:lightcraft`：HEAD `47d9fef1` → `2c204b43`
+- • `catalog:notecraft`：HEAD `3482cedf` → `bfc91e77`
+- • `catalog:pdfcraft`：HEAD `95d00041` → `aa269c3a`
+- • `catalog:photocraft`：HEAD `3f0f2be1` → `be38fb56`
+- • `catalog:solidcraft`：HEAD `5775106f` → `f679db30`
+- • `catalog:soundcraft`：HEAD `e5b26ca9` → `28eaf0cb`
+- • `catalog:vectorcraft`：HEAD `cf5ce664` → `99649aa8`
+- • `catalog:wordcraft`：HEAD `698d70a6` → `f3e32b1f`
+- `top-tag:tzhazuma/dsh-android->deepseek-ai/deepseek-harness` 变化
 
 ## 2. 各移植仓库对应的上游状态
 
@@ -51,15 +33,15 @@
 | `tzhazuma/artcraft-mobile-port` | `storytold/craft-launcher` | `main`: `1bd3896b` (2026-12-25) | `v0.21.3` | `0.21.3` | Guide + experimental patches; per-app catalog tracked above |
 | `tzhazuma/blender-android` | `blender/blender` | `android`: `2ca6aa7b` (2026-11-30)<br>`main`: `322b32c6` (2026-12-25) / 最新 tag: `v5.3.1` | `—` | `—` | Tracks official blender android branch and newest version tags |
 | `tzhazuma/craft-launcher-android` | `storytold/craft-launcher` | `main`: `1bd3896b` (2026-12-25) | `v0.21.3` | `0.21.3` |  |
-| `tzhazuma/dsh-android` | `deepseek-ai/deepseek-harness` | `master`: `e018ed8b` (2026-12-23) / 最新 tag: `dsh-v0.4.0-alpha.1` | `—` | `—` | dsh ships pre-release tags (e.g. dsh-v0.3.0-rc.4); npm latest is authoritative |
-| `tzhazuma/freecad-android` | `FreeCAD/FreeCAD` | `main`: `4dc6c1ac` (2026-12-26) | `26.3` | `—` | Compare FreeCAD release 26.3 and main HEAD; full APK needs Qt/OCCT prefix rebuild |
-| `tzhazuma/gridcraft-android` | `storytold/gridcraft` | `main`: `0cc3e46b` (2026-12-26) | `v0.20.0` | `0.20.0` |  |
+| `tzhazuma/dsh-android` | `deepseek-ai/deepseek-harness` | `master`: `22f5e5ba` (2026-12-26) / 最新 tag: `dsh-v0.4.0-alpha.2` | `—` | `—` | dsh ships pre-release tags (e.g. dsh-v0.3.0-rc.4); npm latest is authoritative |
+| `tzhazuma/freecad-android` | `FreeCAD/FreeCAD` | `main`: `baf5903f` (2026-12-26) | `26.3` | `—` | Compare FreeCAD release 26.3 and main HEAD; full APK needs Qt/OCCT prefix rebuild |
+| `tzhazuma/gridcraft-android` | `storytold/gridcraft` | `main`: `e21e9d49` (2026-12-26) | `v0.20.0` | `0.20.0` |  |
 | `tzhazuma/homebrew-py` | `Homebrew/brew` | `main`: `7b69e9a0` (2026-12-25) | `7.0.22` | `—` | homebrew-py also runs its own weekly track-upstream.yml |
 | `tzhazuma/homebrew-py` | `Homebrew/homebrew-core` | `main`: `cd48aced` (2026-12-26) | `—` | `—` | homebrew-py also runs its own weekly track-upstream.yml |
 | `tzhazuma/logisim-evolution-mobile` | `logisim-evolution/logisim-evolution` | `main`: `df5c496a` (2026-12-25) | `v5.1.0` | `—` | Reference commit is behavioral reference for clean-room mobile model; check upstream drift 距行为参考提交 `+28` 个上游提交。 |
-| `tzhazuma/notecraft-android` | `AlienTechSoftware/notecraft` | `main`: `3482cedf` (2026-12-26) | `v0.0.43` | `0.0.43` | Community NoteCraft app from launcher catalog (package com.alientechsoftware.notecraft); official upstream android/ crate build |
+| `tzhazuma/notecraft-android` | `AlienTechSoftware/notecraft` | `main`: `bfc91e77` (2026-12-26) | `v0.0.43` | `0.0.43` | Community NoteCraft app from launcher catalog (package com.alientechsoftware.notecraft); official upstream android/ crate build |
 | `tzhazuma/octave-android` | `gnu-octave/octave` | `default`: `f4e69f82` (2026-12-24) | `—` | `—` | Version authority is ftp.gnu.org tarball release (11.3.0 at baseline) |
-| `tzhazuma/termux-relocated-fixes` | `termux/termux-packages` | `master`: `83e69ae5` (2026-12-26) | `—` | `—` |  |
+| `tzhazuma/termux-relocated-fixes` | `termux/termux-packages` | `master`: `c67d81fb` (2026-12-26) | `—` | `—` |  |
 | `tzhazuma/termux-relocated-fixes` | `termux/termux-tools` | `master`: `2fae61db` (2026-12-22) | `—` | `—` |  |
 | `tzhazuma/vscode-android` | `coder/code-server` | `main`: `75186620` (2026-12-19) | `v4.151.0` | `—` |  |
 
@@ -109,22 +91,22 @@
 
 | Fork | 上游 | ahead | behind | 状态 | 自动同步结果 |
 |---|---|---|---|---|---|
-| `tzhazuma/FreeCAD` | `FreeCAD/FreeCAD` | 0 | 0 | ✅ 已同步 | — |
+| `tzhazuma/FreeCAD` | `FreeCAD/FreeCAD` | 0 | 1 | 落后 | — |
 | `tzhazuma/brew` | `Homebrew/brew` | 8 | 0 | ✅ 已同步 | — |
 | `tzhazuma/cadcraft` | `storytold/cadcraft` | 0 | 0 | ✅ 已同步 | — |
 | `tzhazuma/craft-launcher` | `storytold/craft-launcher` | 0 | 0 | ✅ 已同步 | — |
-| `tzhazuma/deckcraft` | `storytold/deckcraft` | 0 | 0 | ✅ 已同步 | — |
-| `tzhazuma/deepseek-harness` | `deepseek-ai/deepseek-harness` | 0 | 0 | ✅ 已同步 | — |
-| `tzhazuma/designcraft` | `storytold/designcraft` | 0 | 0 | ✅ 已同步 | — |
+| `tzhazuma/deckcraft` | `storytold/deckcraft` | 0 | 2 | 落后 | — |
+| `tzhazuma/deepseek-harness` | `deepseek-ai/deepseek-harness` | 0 | 228 | 落后 | — |
+| `tzhazuma/designcraft` | `storytold/designcraft` | 0 | 8 | 落后 | — |
 | `tzhazuma/effectcraft` | `storytold/effectcraft` | 0 | 0 | ✅ 已同步 | — |
 | `tzhazuma/figcraft` | `storytold/figcraft` | 0 | 0 | ✅ 已同步 | — |
 | `tzhazuma/filmcraft` | `storytold/filmcraft` | 0 | 0 | ✅ 已同步 | — |
-| `tzhazuma/gridcraft` | `storytold/gridcraft` | 0 | 0 | ✅ 已同步 | — |
-| `tzhazuma/lightcraft` | `storytold/lightcraft` | 0 | 0 | ✅ 已同步 | — |
-| `tzhazuma/pdfcraft` | `storytold/pdfcraft` | 0 | 34 | 落后 | — |
-| `tzhazuma/photocraft` | `storytold/photocraft` | 0 | 0 | ✅ 已同步 | — |
-| `tzhazuma/soundcraft` | `storytold/soundcraft` | 0 | 0 | ✅ 已同步 | — |
-| `tzhazuma/termux-packages` | `termux/termux-packages` | 0 | 0 | ✅ 已同步 | — |
+| `tzhazuma/gridcraft` | `storytold/gridcraft` | 0 | 13 | 落后 | — |
+| `tzhazuma/lightcraft` | `storytold/lightcraft` | 0 | 70 | 落后 | — |
+| `tzhazuma/pdfcraft` | `storytold/pdfcraft` | 0 | 56 | 落后 | — |
+| `tzhazuma/photocraft` | `storytold/photocraft` | 0 | 93 | 落后 | — |
+| `tzhazuma/soundcraft` | `storytold/soundcraft` | 0 | 165 | 落后 | — |
+| `tzhazuma/termux-packages` | `termux/termux-packages` | 0 | 5 | 落后 | — |
 | `tzhazuma/termux-tools` | `termux/termux-tools` | 0 | 0 | ✅ 已同步 | — |
-| `tzhazuma/vectorcraft` | `storytold/vectorcraft` | 0 | 0 | ✅ 已同步 | — |
-| `tzhazuma/wordcraft` | `storytold/wordcraft` | 0 | 0 | ✅ 已同步 | — |
+| `tzhazuma/vectorcraft` | `storytold/vectorcraft` | 0 | 43 | 落后 | — |
+| `tzhazuma/wordcraft` | `storytold/wordcraft` | 0 | 16 | 落后 | — |
