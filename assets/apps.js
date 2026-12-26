@@ -141,9 +141,9 @@ window.APPS = [
   },
   {
     id: "anicraft", name: "AniCraft", cat: "art", tag: "2D 动画",
-    desc: "上游 AniCraft egui 动画界面通过 eframe/wgpu GameActivity 原生编译（对齐 v0.3.0 commit e2e8a68d，与鸿蒙同源）。注意：当前为 CPU 渲染档，GPU 加速档与音频输出关闭，文件选择对话框暂回取消；未做真机实测。",
-    size: "45 MB", version: "0.3.0",
-    release: "https://github.com/tzhazuma/artcraft-android/releases/tag/v2026.12.25-candidates"
+    desc: "上游 AniCraft 动画 egui 界面原生编译，已开启上游 GPU stage（anicraft-gpu / wgpu 30 GPU 阶段渲染）与 AAudio 音频输出（libaaudio 已链入，对齐 commit e2e8a68d，与鸿蒙同源）。GPU 自检失败回退 CPU；未做真机实测。",
+    size: "46 MB", version: "0.3.0",
+    release: "https://github.com/tzhazuma/artcraft-android/releases/tag/v2026.12.26-upgrades"
   },
   {
     id: "texturecraft", name: "TextureCraft", cat: "art", tag: "纹理绘制",
@@ -159,21 +159,21 @@ window.APPS = [
   },
   {
     id: "craft-anything", name: "Craft Anything", cat: "art", tag: "应用生成",
-    desc: "上游 Craft Anything 桌面 UI 原生打包进 Android GameActivity（v0.7.0 commit 147ae6fe，与鸿蒙同 commit）。AI/云端生成等桌面宿主能力以包内构建配置为准；未做真机实测。",
+    desc: "上游 Craft Anything 桌面引擎原生 Android 打包（v0.7.0 commit 147ae6fe，与鸿蒙同 commit），已加 INTERNET/局域网明文权限与 Online AI Setup 面板（OpenAI 兼容或 Anthropic URL/密钥/模型，走上游 AiHub/test/list_models）；需自备 API Key，未做真机实测。",
     size: "49 MB", version: "0.7.0",
-    release: "https://github.com/tzhazuma/artcraft-android/releases/tag/v2026.12.25-candidates"
+    release: "https://github.com/tzhazuma/artcraft-android/releases/tag/v2026.12.26-upgrades"
   },
   {
     id: "stencilcraft", name: "StencilCraft", cat: "art", tag: "模板刀模",
-    desc: "上游 StencilCraft 模板/刀模设计界面原生编译 APK（v0.1.1 commit 11e40181，与鸿蒙同源 commit）。桌面布局未针对小屏重排，文件对话框为占位桩；未做真机实测。",
-    size: "137 MB", version: "0.1.1",
-    release: "https://github.com/tzhazuma/artcraft-android/releases/tag/v2026.12.25-candidates"
+    desc: "上游 StencilCraft 刀模/模板设计原生 APK（v0.1.1 commit 11e40181，与鸿蒙同 commit），新增 USB OTG（Android USB Host bulk）与经典蓝牙 SPP 切割发送面板及权限；未做真机或切割机实测。",
+    size: "138 MB", version: "0.1.1",
+    release: "https://github.com/tzhazuma/artcraft-android/releases/tag/v2026.12.26-upgrades"
   },
   {
     id: "loopcraft", name: "LoopCraft", cat: "art", tag: "音乐循环",
-    desc: "上游早期 LoopCraft 音序/循环界面（无正式 tag，固定 main commit b8c44d83，与鸿蒙精确同 commit）。运行真实 LoopcraftApp 会话并适配 CJK 字体与触控尺寸；文件对话框为占位桩，音频设备真机行为未测。",
+    desc: "上游 LoopCraft 音乐循环（无正式 tag，固定 main commit b8c44d83，与鸿蒙精确同 commit），已接通上游 AudioHost（cpal AAudio）硬件音频输出，底部新增播放/停止/Demo+播放控制栏；未做真机实测。",
     size: "77 MB", version: "0.1.1",
-    release: "https://github.com/tzhazuma/artcraft-android/releases/tag/v2026.12.25-candidates"
+    release: "https://github.com/tzhazuma/artcraft-android/releases/tag/v2026.12.26-upgrades"
   },
   {
     id: "boxcraft", name: "BoxCraft", cat: "art", tag: "场景/盒子",
