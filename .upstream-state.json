@@ -46,9 +46,9 @@
       "sha": "cafa0301addd512319e8c43e56e1984464655d21"
     },
     "branch:tzhazuma/homebrew-py->Homebrew/homebrew-core:main": {
-      "date": "2026-12-27T01:22:14Z",
-      "message": "Merge pull request #334804 from Homebrew/bump-djlint-1.54.12",
-      "sha": "ab67d14b471fcc65aa6256b2b78ef3dadbc78995"
+      "date": "2026-12-27T01:41:14Z",
+      "message": "Merge pull request #334808 from Homebrew/bump-letta-code-0.34.118",
+      "sha": "e1fe133403e6da774508db657f9e401e9d609c01"
     },
     "branch:tzhazuma/logisim-evolution-mobile->logisim-evolution/logisim-evolution:main": {
       "date": "2026-12-25T09:52:53Z",
@@ -187,19 +187,19 @@
     },
     "catalog:pdfcraft": {
       "cargo_version": "0.23.1",
-      "head_sha": null,
-      "release_tag": null,
+      "head_sha": "3c28efacf5526cfb84ccbd56c8883876b43c8c53",
+      "release_tag": "v0.23.2",
       "repo": "storytold/pdfcraft"
     },
     "catalog:photocraft": {
       "cargo_version": "0.24.6",
-      "head_sha": "751970f764ba0f0bd336faae018a64d68156cc07",
+      "head_sha": "a12052bcfca99a90fbc167f44d0f1771b912284e",
       "release_tag": "v0.24.6",
       "repo": "storytold/photocraft"
     },
     "catalog:solidcraft": {
       "cargo_version": "0.74.0",
-      "head_sha": "38ee513f8776952f96cd28a34adcb0842fb4c0d5",
+      "head_sha": "78ce3ce458b795352fa1b01cde4cae4818e32a1b",
       "release_tag": "v0.74.0",
       "repo": "tangency-labs/solidcraft"
     },
@@ -223,7 +223,7 @@
     },
     "catalog:vectorcraft": {
       "cargo_version": "0.25.3",
-      "head_sha": "ab3e92b79e60c4d03456b4fa977fc334ff6afd3f",
+      "head_sha": "05a50eb17c9ed750f4bda35b9a501f6830741135",
       "release_tag": "v0.27.0",
       "repo": "storytold/vectorcraft"
     },
