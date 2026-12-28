@@ -73,7 +73,7 @@ class Client:
             headers["Accept"] = "application/vnd.github.raw+json" if raw else "application/vnd.github+json"
             headers["X-GitHub-Api-Version"] = "2022-11-28"
         is_compare = "/compare/" in url
-        max_attempts = 2 if is_compare else 3
+        max_attempts = 2 if is_compare else 4
         per_timeout = 30 if is_compare else timeout
         last_err = ""
         for attempt in range(max_attempts):
@@ -100,7 +100,7 @@ class Client:
                 last_err = f"HTTP {code} {method} {url}: {body_txt[:250]}"
                 if code == 404 and allow_404:
                     return None
-                if code in (429, 500, 502, 503, 504) and attempt < max_attempts - 1:
+                if (code == 0 or code in (429, 500, 502, 503, 504)) and attempt < max_attempts - 1:
                     time.sleep(3 * (attempt + 1))
                     continue
                 raise RuntimeError(last_err)
@@ -771,8 +771,12 @@ def main() -> int:
     # network errors never masquerade as an upstream change next run.
     merged_entries = dict(old_entries)
     for k, v in new_entries.items():
+        if v is not None and isinstance(v, dict) and isinstance(old_entries.get(k), dict):
+            prev = old_entries[k]
+            v = {fk: (fv if fv is not None else prev.get(fk)) for fk, fv in v.items()}
         if v is not None:
             merged_entries[k] = v
+            new_entries[k] = v
 
     changes = [] if first_run else diff_entries(old_entries, new_entries)
     report = render_report(cur, changes, first_run, errors)
