@@ -46,9 +46,9 @@
       "sha": "7b471715a836291509a14df87a24020d0685f352"
     },
     "branch:tzhazuma/homebrew-py->Homebrew/homebrew-core:main": {
-      "date": "2026-12-28T01:27:08Z",
-      "message": "Merge pull request #335154 from abdullahhardal/git-secret-all-bottle",
-      "sha": "e660f3caa37f2c043622cf880ae279229b903d66"
+      "date": "2026-12-28T01:43:40Z",
+      "message": "Merge pull request #335246 from Homebrew/zrepl-test-resource",
+      "sha": "b512a4a52b9a122167833c2d041b05081abe91ea"
     },
     "branch:tzhazuma/logisim-evolution-mobile->logisim-evolution/logisim-evolution:main": {
       "date": "2026-12-25T09:52:53Z",
@@ -56,9 +56,9 @@
       "sha": "df5c496a6f73871449c1d68d8ee89a70ec9be67c"
     },
     "branch:tzhazuma/notecraft-android->AlienTechSoftware/notecraft:main": {
-      "date": "2026-12-28T00:58:46Z",
-      "message": "Write and paste several lines in a table cell (#1245)",
-      "sha": "d54ba134f8d6d51518cf06b08e5e7f378a3c2ee9"
+      "date": "2026-12-28T01:46:37Z",
+      "message": "docs: describe NoteCraft in its own terms (AGENTS.md, READMEs, catalogs) (#1289)",
+      "sha": "fe86d7514be2abeeab82efe7bce07fee7ec186b7"
     },
     "branch:tzhazuma/octave-android->gnu-octave/octave:default": {
       "date": "2026-12-25T16:32:31Z",
@@ -96,9 +96,9 @@
       "version": "0.0.45"
     },
     "catalog:anicraft": {
-      "cargo_version": null,
-      "head_sha": null,
-      "release_tag": null,
+      "cargo_version": "0.4.0",
+      "head_sha": "0de1c3cb970f782cedf9ac401901620a79209e01",
+      "release_tag": "v0.3.0",
       "repo": "storytold/anicraft"
     },
     "catalog:boxcraft": {
@@ -109,20 +109,20 @@
     },
     "catalog:cadcraft": {
       "cargo_version": "0.22.1",
-      "head_sha": "ca08c9b1b5b1564f5b9fe0c95d14f72ffe70b69f",
-      "release_tag": null,
+      "head_sha": "2b60ce7a001a9091c61029d9d9f06ef245c9a52d",
+      "release_tag": "v0.22.1",
       "repo": "storytold/cadcraft"
     },
     "catalog:craft-anything": {
       "cargo_version": "0.8.0",
       "head_sha": "cd7cd13894855f59b0bb4ddcc9b2a83a7c88ed82",
-      "release_tag": null,
+      "release_tag": "v0.7.0",
       "repo": "storytold/craft-anything"
     },
     "catalog:deckcraft": {
       "cargo_version": "0.20.0",
       "head_sha": "4a677dae1687c80a374ce81c0688d859426a2162",
-      "release_tag": null,
+      "release_tag": "v0.21.0",
       "repo": "storytold/deckcraft"
     },
     "catalog:designcraft": {
@@ -133,8 +133,8 @@
     },
     "catalog:effectcraft": {
       "cargo_version": "0.27.1",
-      "head_sha": null,
-      "release_tag": null,
+      "head_sha": "4d57c38aa7eb10e184dc8c2d9525de24b168fdca",
+      "release_tag": "v0.27.0",
       "repo": "storytold/effectcraft"
     },
     "catalog:figcraft": {
@@ -181,7 +181,7 @@
     },
     "catalog:notecraft": {
       "cargo_version": "0.0.45",
-      "head_sha": "d54ba134f8d6d51518cf06b08e5e7f378a3c2ee9",
+      "head_sha": "ad57cd0bf95dc6cb22f25562002a8151b1d57725",
       "release_tag": "v0.0.44",
       "repo": "AlienTechSoftware/notecraft"
     },
@@ -193,13 +193,13 @@
     },
     "catalog:photocraft": {
       "cargo_version": "0.24.6",
-      "head_sha": null,
+      "head_sha": "b9a6e15961fb5deeb9ba3c5ddfb8a7718f458183",
       "release_tag": "v0.24.6",
       "repo": "storytold/photocraft"
     },
     "catalog:solidcraft": {
       "cargo_version": "0.75.0",
-      "head_sha": "506096b074cc660e26f03066651b95cefca16a3b",
+      "head_sha": "24ef828f4d3ad02d10d8127c2d496f2f222f1472",
       "release_tag": "v0.75.0",
       "repo": "tangency-labs/solidcraft"
     },
@@ -218,13 +218,13 @@
     "catalog:texturecraft": {
       "cargo_version": "0.7.4",
       "head_sha": "b7ce09a0476635466e057dc75b9cc1540ddce437",
-      "release_tag": null,
+      "release_tag": "v0.7.4",
       "repo": "storytold/texturecraft"
     },
     "catalog:vectorcraft": {
       "cargo_version": "0.25.3",
       "head_sha": "62a7ef76212c067800d0b47980e84b81d36286af",
-      "release_tag": null,
+      "release_tag": "v0.27.0",
       "repo": "storytold/vectorcraft"
     },
     "catalog:wordcraft": {
