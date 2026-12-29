@@ -343,12 +343,24 @@ def collect_all(client: Client, manifest: dict[str, Any], root: pathlib.Path,
     catalog_apps: list[dict[str, Any]] = []
     if cc.get("url"):
         try:
-            raw_toml = client.request(cc["url"], raw=True)
+            raw_toml = client.request(cc["url"], raw=True, timeout=10)
             doc = tomllib.loads(raw_toml)
             catalog_apps = doc.get("apps", [])
         except Exception as e:
-            current["catalog_error"] = str(e)
-            errors.append(f"launcher catalog fetch failed: {e}")
+            fallback = cc.get("fallback_url")
+            if fallback:
+                try:
+                    raw_toml = client.request(fallback, raw=True, timeout=20)
+                    doc = tomllib.loads(raw_toml)
+                    catalog_apps = doc.get("apps", [])
+                    current["catalog_fallback_used"] = fallback
+                    log(f"launcher catalog fetched via fallback {fallback}")
+                except Exception as e2:
+                    current["catalog_error"] = f"{e}; fallback failed: {e2}"
+                    errors.append(f"launcher catalog fetch failed: {current['catalog_error']}")
+            else:
+                current["catalog_error"] = str(e)
+                errors.append(f"launcher catalog fetch failed: {e}")
 
     catalog_repos: dict[str, dict[str, Any]] = {}
     for a in catalog_apps:
